@@ -102,7 +102,7 @@ function drawCondensation(now){
  condensationLast=now;
  art.style.setProperty('--condensation-opacity',String(reveal));
  ctx.setTransform(condensationCanvas.width/Math.max(1,cw),0,0,condensationCanvas.height/Math.max(1,ch),0,0);ctx.clearRect(0,0,cw,ch);
- const {ox,oy,sw,sh}=condensationTransform,maxDrift=Math.max(2,Math.min(7,sw*.008)),speed=Math.max(1.2,sw*.004);
+ const {ox,oy,sw,sh}=condensationTransform,maxDrift=Math.max(6,Math.min(21,sw*.024)),speed=Math.max(3.6,sw*.012);
  for(const q of condensationParticles){
  q.age+=dt;if(q.age>=q.life)respawnMineral(q);
  const [vx,vy]=mineralCurl(q.x-cw*.5,q.y-ch*.5,seconds*1.35,scale);

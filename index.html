@@ -568,7 +568,7 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 
 
 #jade-archive .record-image-scroll{overflow:auto;overscroll-behavior:contain}
-#jade-archive #record-image{display:block;width:100%;height:auto;margin:0}
+#jade-archive #record-image{display:block;width:100%;height:auto;margin:0;background:#000}
 
 
 #jade-archive #record :is(dl,p,.actions){max-width:760px;margin-inline:auto}
@@ -1153,6 +1153,22 @@ imageScroll.addEventListener('keydown', event => {
 image.addEventListener('load',paintZoom);
 window.addEventListener('resize',paintZoom);
 let current = 0;
+function prepareRecordImage(card) {
+  const thumbnail = card.querySelector('img');
+  const preview = get('record-image');
+  preview.width = thumbnail.naturalWidth || thumbnail.width;
+  preview.height = thumbnail.naturalHeight || thumbnail.height;
+  if (preview.src !== thumbnail.src) preview.src = thumbnail.src;
+  return preview;
+}
+function decodeRecordImage(preview) {
+  if (typeof preview.decode !== 'function') return Promise.resolve();
+  return new Promise(resolve => {
+    const timer = setTimeout(resolve,900);
+    const finish = () => {clearTimeout(timer);resolve()};
+    preview.decode().then(finish,finish);
+  });
+}
 function showRecord(position) {
   current = position;
   const card = cards[position];
@@ -1160,7 +1176,7 @@ function showRecord(position) {
   const [name, type, materials, year, workshop, caption] = records[index];
   get('record-id').textContent = 'Jade Circuits / ' + String(index + 1).padStart(2, '0');
   get('record-title').textContent = name;
-  get('record-image').src = card.querySelector('img').src;
+  prepareRecordImage(card);
   get('record-image').alt = name + ', speculative jade ' + type.toLowerCase();
   const download = get('record-download');
   download.href = get('record-image').src;
@@ -1198,7 +1214,7 @@ function fadeArchive(hidden) {
     archiveContent.classList.toggle('archive-content-hidden',hidden);
   });
 }
-async function switchArchiveView(update) {
+async function switchArchiveView(update,prepare) {
   if (switchingArchiveView) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
     update();
@@ -1206,15 +1222,16 @@ async function switchArchiveView(update) {
   }
   switchingArchiveView = true;
   try {
-    await fadeArchive(true);
+    await Promise.all([fadeArchive(true),prepare?.()]);
     update();
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     await fadeArchive(false);
   } finally {
     switchingArchiveView = false;
   }
 }
 cards.forEach((card, position) => card.addEventListener('click', () =>
-  switchArchiveView(() => showRecord(position))
+  switchArchiveView(() => showRecord(position),() => decodeRecordImage(prepareRecordImage(card)))
 ));
 get('previous').addEventListener('click', () => showRecord(current - 1));
 get('next').addEventListener('click', () => showRecord(current + 1));

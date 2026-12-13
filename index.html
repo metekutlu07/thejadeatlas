@@ -726,133 +726,119 @@ body.lab :is(.pixel-values .readout,#z){color:var(--jade-accent)}
 #jade-about .about-lineage .lineage-label{margin-top:12px;font-weight:500}
 #jade-about .about-lineage figcaption{font-size:.82em;color:#91ac9c;margin-top:18px;text-align:left}
 @media(max-width:700px){#jade-about .about-lineage .lineage-branches{gap:10px}#jade-about .about-lineage .about-node{padding:9px 5px}#jade-about .about-lineage .lineage-origin{padding:10px 12px}#jade-about .about-lineage .lineage-fork{height:36px}}
-</style><style>#jade-archive #archaeological-references{max-width:760px;margin:32px auto;color:inherit}#jade-archive #archaeological-references h3{color:var(--specimen-accent,#a7d6bc);font:500 17px/1.4 "Geist Mono",monospace;margin:0 0 12px}#jade-archive .archaeological-entry{border-top:1px solid #425448;padding:18px 0}#jade-archive .archaeological-entry h4{font:500 16px/1.4 "Geist Mono",monospace;color:#e3ebe4;margin:0 0 5px}#jade-archive .reference-location,#jade-archive .reference-note,#jade-archive .archaeological-entry a{color:#91ac9c;font-size:.88em}#jade-archive .archaeological-entry p{font-size:var(--specimen-body,15px);margin:8px 0}#jade-archive .archaeological-entry a{text-decoration:underline;text-underline-offset:3px}</style><style>#jade-archive .archive-index-nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 32px}#jade-archive .archive-index-nav a,#jade-archive .family-device{display:inline-block;border:1px solid #425448;padding:8px 12px;color:#a7d6bc;background:transparent;font:inherit;cursor:pointer}#jade-archive .archive-index{margin:65px auto 35px;max-width:1000px;scroll-margin-top:24px}#jade-archive .archive-index h2{color:#a7d6bc;font:400 clamp(22px,3vw,34px)/1.3 "Geist Mono",monospace}#jade-archive .archive-index table{width:100%;border-collapse:collapse;font:inherit}#jade-archive .archive-index th,#jade-archive .archive-index td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #425448}#jade-archive .archive-index th{font-weight:500}#jade-archive .family-device{margin:2px;padding:4px 8px}#jade-archive .reference-devices{margin-top:10px}#jade-archive #record-vignette[hidden]{display:none!important}#jade-archive .archive-index .archaeological-entry{font-size:15px;line-height:1.6}#jade-archive .archive-index .archaeological-entry a{color:#91ac9c}@media(max-width:600px){#jade-archive .archive-index th,#jade-archive .archive-index td{padding:9px 4px}#jade-archive .family-device{padding:4px}}</style><style>#jade-archive{overflow-anchor:none;scroll-behavior:auto!important}#jade-archive [hidden]{display:none!important}#jade-archive .archive-index{margin:0 auto 35px;padding-top:clamp(20px,4vw,48px)}#jade-archive .archive-index .record-heading{align-items:center;margin-bottom:26px}#jade-archive .archive-index h2{margin:0;outline:none}#jade-archive .archaeological-entry:has(.reference-photo){display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:18px;align-items:start}#jade-archive .reference-photo{display:block;text-decoration:none!important}#jade-archive .reference-photo img{width:100%;height:auto;max-height:160px;object-fit:contain;display:block}#jade-archive .reference-photo small{display:block;font-size:10px;line-height:1.3;margin-top:5px}#jade-archive .reference-devices{grid-column:1/-1}#jade-archive .reference-copy{min-width:0}#jade-archive .object .name{margin-bottom:0}@media(max-width:600px){#jade-archive .archaeological-entry:has(.reference-photo){grid-template-columns:90px minmax(0,1fr);gap:12px}}</style><style>#jade-archive #record .record-heading{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:22px}#jade-archive #record .record-title-block{width:100%;min-width:0}#jade-archive #record #close{display:inline-flex;align-items:center;min-height:44px;background:transparent;border:0;padding:0 12px 0 0;color:#a7d6bc;letter-spacing:0;font:400 12px/1.4 "Geist Mono",monospace}#jade-archive #record #close:hover,#jade-archive #record #close:focus-visible{text-decoration:underline;text-underline-offset:4px}#jade-archive #record #record-title{max-width:100%;margin-top:7px}#jade-archive #record .actions{margin-top:40px}#jade-archive .reference-photo img{margin:0}#entry-gate.entry-ready .entry-inner{visibility:visible}@media(max-width:700px){#jade-archive #record .record-heading{gap:9px;margin-bottom:20px}#jade-archive #record #close{font-size:12px}}</style></head><body class="home initializing"><div class="status-bar-edge" aria-hidden="true"></div><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div id="archive-curtain" aria-hidden="true"></div><div class="archive-content">
+</style><style>#jade-archive #archaeological-references{max-width:760px;margin:32px auto;color:inherit}#jade-archive #archaeological-references h3{color:var(--specimen-accent,#a7d6bc);font:500 17px/1.4 "Geist Mono",monospace;margin:0 0 12px}#jade-archive .archaeological-entry{border-top:1px solid #425448;padding:18px 0}#jade-archive .archaeological-entry h4{font:500 16px/1.4 "Geist Mono",monospace;color:#e3ebe4;margin:0 0 5px}#jade-archive .reference-location,#jade-archive .reference-note,#jade-archive .archaeological-entry a{color:#91ac9c;font-size:.88em}#jade-archive .archaeological-entry p{font-size:var(--specimen-body,15px);margin:8px 0}#jade-archive .archaeological-entry a{text-decoration:underline;text-underline-offset:3px}</style><style>#jade-archive .archive-index-nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 32px}#jade-archive .archive-index-nav a,#jade-archive .family-device{display:inline-block;border:1px solid #425448;padding:8px 12px;color:#a7d6bc;background:transparent;font:inherit;cursor:pointer}#jade-archive .archive-index{margin:65px auto 35px;max-width:1000px;scroll-margin-top:24px}#jade-archive .archive-index h2{color:#a7d6bc;font:400 clamp(22px,3vw,34px)/1.3 "Geist Mono",monospace}#jade-archive .archive-index table{width:100%;border-collapse:collapse;font:inherit}#jade-archive .archive-index th,#jade-archive .archive-index td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #425448}#jade-archive .archive-index th{font-weight:500}#jade-archive .family-device{margin:2px;padding:4px 8px}#jade-archive .reference-devices{margin-top:10px}#jade-archive #record-vignette[hidden]{display:none!important}#jade-archive .archive-index .archaeological-entry{font-size:15px;line-height:1.6}#jade-archive .archive-index .archaeological-entry a{color:#91ac9c}@media(max-width:600px){#jade-archive .archive-index th,#jade-archive .archive-index td{padding:9px 4px}#jade-archive .family-device{padding:4px}}</style><style>#jade-archive{overflow-anchor:none;scroll-behavior:auto!important}#jade-archive [hidden]{display:none!important}#jade-archive .archive-index{margin:0 auto 35px;padding-top:clamp(20px,4vw,48px)}#jade-archive .archive-index .record-heading{align-items:center;margin-bottom:26px}#jade-archive .archive-index h2{margin:0;outline:none}#jade-archive .archaeological-entry:has(.reference-photo){display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:18px;align-items:start}#jade-archive .reference-photo{display:block;text-decoration:none!important}#jade-archive .reference-photo img{width:100%;height:auto;max-height:160px;object-fit:contain;display:block}#jade-archive .reference-photo small{display:block;font-size:10px;line-height:1.3;margin-top:5px}#jade-archive .reference-devices{grid-column:1/-1}#jade-archive .reference-copy{min-width:0}#jade-archive .object .name{margin-bottom:0}@media(max-width:600px){#jade-archive .archaeological-entry:has(.reference-photo){grid-template-columns:90px minmax(0,1fr);gap:12px}}</style><style>#jade-archive #record .record-heading{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:22px}#jade-archive #record .record-title-block{width:100%;min-width:0}#jade-archive #record #close{display:inline-flex;align-items:center;min-height:44px;background:transparent;border:0;padding:0 12px 0 0;color:#a7d6bc;letter-spacing:0;font:400 12px/1.4 "Geist Mono",monospace}#jade-archive #record #close:hover,#jade-archive #record #close:focus-visible{text-decoration:underline;text-underline-offset:4px}#jade-archive #record #record-title{max-width:100%;margin-top:7px}#jade-archive #record .actions{margin-top:40px}#jade-archive .reference-photo img{margin:0}#entry-gate.entry-ready .entry-inner{visibility:visible}@media(max-width:700px){#jade-archive #record .record-heading{gap:9px;margin-bottom:20px}#jade-archive #record #close{font-size:12px}}</style><style>
+#jade-archive .archive-index .record-heading{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:26px}
+#jade-archive .archive-index .index-back{display:inline-flex;align-items:center;min-height:44px;background:transparent;border:0;padding:0 12px 0 0;color:#a7d6bc;letter-spacing:0;font:400 12px/1.4 "Geist Mono",monospace}
+#jade-archive .archive-index .index-back:hover,#jade-archive .archive-index .index-back:focus-visible{text-decoration:underline;text-underline-offset:4px}
+#jade-archive .archive-index-nav{justify-content:center;text-align:center}
+#jade-archive .archive-index-nav a{text-align:center}
+#jade-archive .object .card-caption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%;min-width:0;margin:9px 0 0;grid-row:2;grid-column:1;align-self:start;box-sizing:border-box}
+#jade-archive .object .card-caption .name{display:block;flex:1;min-width:0;padding:0;margin:0;text-align:left;overflow-wrap:anywhere}
+#jade-archive .object .card-caption .card-number{position:static;inset:auto;flex:none;margin:0;align-self:baseline;white-space:nowrap;line-height:1.35}
+@media(max-width:700px){#jade-archive .object .card-caption{padding-inline:clamp(20px,5vw,72px)}#jade-archive .archive-index-nav{flex-direction:column;align-items:center}#jade-archive .archive-index .record-heading{gap:9px}}
+</style></head><body class="home initializing"><div class="status-bar-edge" aria-hidden="true"></div><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div id="archive-curtain" aria-hidden="true"></div><div class="archive-content">
 <div id="archive-list"><section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
 <p>A catalogue of imagined computing objects from the West Liao River Basin, in a world where Hongshan jade carving developed into a technology for computation.</p>
-</section><div class="archive-index-nav"><a href="#archive-families">Technological Families →</a><a href="#archive-reference-index">Archaeological References →</a></div>
+</section><div class="archive-index-nav"><a href="#archive-families">Technological Families</a><a href="#archive-reference-index">Archaeological References</a></div>
 <div class="grid">
 <button class="object" type="button" data-index="0">
   <img src="/assets/archive/ja-00-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Cloud-Hooked Optical Core</span>
-  <span class="card-number">JA-00</span>
+  <span class="card-caption"><span class="name">Cloud-Hooked Optical Core</span><span class="card-number">JA-00</span></span>
 </button>
 <button class="object" type="button" data-index="1">
   <img src="/assets/archive/ja-01-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Dragon Photonic Capacitor</span>
-  <span class="card-number">JA-01</span>
+  <span class="card-caption"><span class="name">Dragon Photonic Capacitor</span><span class="card-number">JA-01</span></span>
 </button>
 <button class="object" type="button" data-index="2">
   <img src="/assets/archive/ja-02-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Twin-Owl Logic Gate</span>
-  <span class="card-number">JA-02</span>
+  <span class="card-caption"><span class="name">Twin-Owl Logic Gate</span><span class="card-number">JA-02</span></span>
 </button>
 <button class="object" type="button" data-index="3">
   <img src="/assets/archive/ja-03-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Serpentine Dragon Memory Tablet</span>
-  <span class="card-number">JA-03</span>
+  <span class="card-caption"><span class="name">Serpentine Dragon Memory Tablet</span><span class="card-number">JA-03</span></span>
 </button>
 <button class="object" type="button" data-index="4">
   <img src="/assets/archive/ja-04-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Cicada Clock</span>
-  <span class="card-number">JA-04</span>
+  <span class="card-caption"><span class="name">Cicada Clock</span><span class="card-number">JA-04</span></span>
 </button>
 <button class="object" type="button" data-index="5">
   <img src="/assets/archive/ja-05-thumb.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async">
-  <span class="name">Celestial Astrolabe</span>
-  <span class="card-number">JA-05</span>
+  <span class="card-caption"><span class="name">Celestial Astrolabe</span><span class="card-number">JA-05</span></span>
 </button>
 <button class="object" type="button" data-index="6">
   <img src="/assets/archive/ja-06-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Red Dragon Mainboard</span>
-  <span class="card-number">JA-06</span>
+  <span class="card-caption"><span class="name">Red Dragon Mainboard</span><span class="card-number">JA-06</span></span>
 </button>
 <button class="object" type="button" data-index="7">
   <img src="/assets/archive/ja-07-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Nine-Ring Owl Processor</span>
-  <span class="card-number">JA-07</span>
+  <span class="card-caption"><span class="name">Nine-Ring Owl Processor</span><span class="card-number">JA-07</span></span>
 </button>
 <button class="object" type="button" data-index="8">
   <img src="/assets/archive/ja-08-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Dragon-Owl Synchronization Device</span>
-  <span class="card-number">JA-08</span>
+  <span class="card-caption"><span class="name">Dragon-Owl Synchronization Device</span><span class="card-number">JA-08</span></span>
 </button>
 <button class="object" type="button" data-index="9">
   <img src="/assets/archive/ja-09-thumb.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async">
-  <span class="name">Cloud-Dragon Resonator</span>
-  <span class="card-number">JA-09</span>
+  <span class="card-caption"><span class="name">Cloud-Dragon Resonator</span><span class="card-number">JA-09</span></span>
 </button>
 <button class="object" type="button" data-index="10">
   <img src="/assets/archive/ja-10-thumb.webp" width="1152" height="864" alt="" loading="lazy" decoding="async">
-  <span class="name">Concentric Dragon Processor</span>
-  <span class="card-number">JA-10</span>
+  <span class="card-caption"><span class="name">Concentric Dragon Processor</span><span class="card-number">JA-10</span></span>
 </button>
 <button class="object" type="button" data-index="11">
   <img src="/assets/archive/ja-11-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Cloud-Crested Memory Matrix</span>
-  <span class="card-number">JA-11</span>
+  <span class="card-caption"><span class="name">Cloud-Crested Memory Matrix</span><span class="card-number">JA-11</span></span>
 </button>
 <button class="object" type="button" data-index="12">
   <img src="/assets/archive/ja-12-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Openwork Dragon Lattice</span>
-  <span class="card-number">JA-12</span>
+  <span class="card-caption"><span class="name">Openwork Dragon Lattice</span><span class="card-number">JA-12</span></span>
 </button>
 <button class="object" type="button" data-index="13">
   <img src="/assets/archive/ja-13-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Four-Bridge Dragon Processor</span>
-  <span class="card-number">JA-13</span>
+  <span class="card-caption"><span class="name">Four-Bridge Dragon Processor</span><span class="card-number">JA-13</span></span>
 </button>
 <button class="object" type="button" data-index="14">
   <img src="/assets/archive/ja-14-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Four-Vortex Computational Matrix</span>
-  <span class="card-number">JA-14</span>
+  <span class="card-caption"><span class="name">Four-Vortex Computational Matrix</span><span class="card-number">JA-14</span></span>
 </button>
 <button class="object" type="button" data-index="15">
   <img src="/assets/archive/ja-15-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Continuous Cloud Matrix</span>
-  <span class="card-number">JA-15</span>
+  <span class="card-caption"><span class="name">Continuous Cloud Matrix</span><span class="card-number">JA-15</span></span>
 </button>
 <button class="object" type="button" data-index="16">
   <img src="/assets/archive/ja-16-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
-  <span class="name">Crowned Dragon Processor</span>
-  <span class="card-number">JA-16</span>
+  <span class="card-caption"><span class="name">Crowned Dragon Processor</span><span class="card-number">JA-16</span></span>
 </button>
 <button class="object" type="button" data-index="17">
   <img src="/assets/archive/ja-17-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Triple-Totem Processor</span>
-  <span class="card-number">JA-17</span>
+  <span class="card-caption"><span class="name">Triple-Totem Processor</span><span class="card-number">JA-17</span></span>
 </button>
 <button class="object" type="button" data-index="18">
   <img src="/assets/archive/ja-18-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Dragon-Phoenix Transceiver</span>
-  <span class="card-number">JA-18</span>
+  <span class="card-caption"><span class="name">Dragon-Phoenix Transceiver</span><span class="card-number">JA-18</span></span>
 </button>
 <button class="object" type="button" data-index="19">
   <img src="/assets/archive/ja-19-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Twin-Scroll Optical Processor</span>
-  <span class="card-number">JA-19</span>
+  <span class="card-caption"><span class="name">Twin-Scroll Optical Processor</span><span class="card-number">JA-19</span></span>
 </button>
 <button class="object" type="button" data-index="20">
   <img src="/assets/archive/ja-20-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Collective Owl Processor</span>
-  <span class="card-number">JA-20</span>
+  <span class="card-caption"><span class="name">Collective Owl Processor</span><span class="card-number">JA-20</span></span>
 </button>
 <button class="object" type="button" data-index="21">
   <img src="/assets/archive/ja-21-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
-  <span class="name">Zoomorphic Memory Matrix</span>
-  <span class="card-number">JA-21</span>
+  <span class="card-caption"><span class="name">Zoomorphic Memory Matrix</span><span class="card-number">JA-21</span></span>
 </button>
 <button class="object" type="button" data-index="22">
   <img src="/assets/archive/ja-22-thumb.webp" width="1024" height="768" alt="" loading="lazy" decoding="async">
-  <span class="name">Avian-Core Motherboard</span>
-  <span class="card-number">JA-22</span>
+  <span class="card-caption"><span class="name">Avian-Core Motherboard</span><span class="card-number">JA-22</span></span>
 </button>
 <button class="object" type="button" data-index="23">
   <img src="/assets/archive/ja-23-thumb.webp" width="1024" height="768" alt="" loading="lazy" decoding="async">
-  <span class="name">Twin-Dragon Optical Processor</span>
-  <span class="card-number">JA-23</span>
+  <span class="card-caption"><span class="name">Twin-Dragon Optical Processor</span><span class="card-number">JA-23</span></span>
 </button>
-</div></div><section id="archive-families" class="archive-index" hidden><div class="record-heading"><h2 tabindex="-1">Technological Families</h2><button type="button" class="index-back">← Archive</button></div><table><thead><tr><th>Technological family</th><th>Devices</th></tr></thead><tbody><tr><th scope="row">Energy and resonance</th><td><button type="button" class="family-device" data-record-id="1">JA-01</button> <button type="button" class="family-device" data-record-id="4">JA-04</button> <button type="button" class="family-device" data-record-id="9">JA-09</button> <button type="button" class="family-device" data-record-id="22">JA-22</button></td></tr><tr><th scope="row">Perception and observation</th><td><button type="button" class="family-device" data-record-id="5">JA-05</button> <button type="button" class="family-device" data-record-id="20">JA-20</button></td></tr><tr><th scope="row">Memory and knowledge</th><td><button type="button" class="family-device" data-record-id="3">JA-03</button> <button type="button" class="family-device" data-record-id="11">JA-11</button> <button type="button" class="family-device" data-record-id="21">JA-21</button></td></tr><tr><th scope="row">Processing and transformation</th><td><button type="button" class="family-device" data-record-id="0">JA-00</button> <button type="button" class="family-device" data-record-id="2">JA-02</button> <button type="button" class="family-device" data-record-id="6">JA-06</button> <button type="button" class="family-device" data-record-id="7">JA-07</button> <button type="button" class="family-device" data-record-id="10">JA-10</button> <button type="button" class="family-device" data-record-id="13">JA-13</button> <button type="button" class="family-device" data-record-id="14">JA-14</button> <button type="button" class="family-device" data-record-id="16">JA-16</button> <button type="button" class="family-device" data-record-id="17">JA-17</button> <button type="button" class="family-device" data-record-id="19">JA-19</button> <button type="button" class="family-device" data-record-id="23">JA-23</button></td></tr><tr><th scope="row">Communication and synchronization</th><td><button type="button" class="family-device" data-record-id="8">JA-08</button> <button type="button" class="family-device" data-record-id="18">JA-18</button></td></tr><tr><th scope="row">Distributed intelligence</th><td><button type="button" class="family-device" data-record-id="12">JA-12</button> <button type="button" class="family-device" data-record-id="15">JA-15</button></td></tr></tbody></table></section><section id="archive-reference-index" class="archive-index" hidden><div class="record-heading"><h2 tabindex="-1">Archaeological References</h2><button type="button" class="index-back">← Archive</button></div><div id="archive-reference-entries"></div></section>
+</div></div><section id="archive-families" class="archive-index" hidden><div class="record-heading"><button type="button" class="index-back">← Archive</button><h2 tabindex="-1">Technological Families</h2></div><table><thead><tr><th>Technological family</th><th>Devices</th></tr></thead><tbody><tr><th scope="row">Energy and resonance</th><td><button type="button" class="family-device" data-record-id="1">JA-01</button> <button type="button" class="family-device" data-record-id="4">JA-04</button> <button type="button" class="family-device" data-record-id="9">JA-09</button> <button type="button" class="family-device" data-record-id="22">JA-22</button></td></tr><tr><th scope="row">Perception and observation</th><td><button type="button" class="family-device" data-record-id="5">JA-05</button> <button type="button" class="family-device" data-record-id="20">JA-20</button></td></tr><tr><th scope="row">Memory and knowledge</th><td><button type="button" class="family-device" data-record-id="3">JA-03</button> <button type="button" class="family-device" data-record-id="11">JA-11</button> <button type="button" class="family-device" data-record-id="21">JA-21</button></td></tr><tr><th scope="row">Processing and transformation</th><td><button type="button" class="family-device" data-record-id="0">JA-00</button> <button type="button" class="family-device" data-record-id="2">JA-02</button> <button type="button" class="family-device" data-record-id="6">JA-06</button> <button type="button" class="family-device" data-record-id="7">JA-07</button> <button type="button" class="family-device" data-record-id="10">JA-10</button> <button type="button" class="family-device" data-record-id="13">JA-13</button> <button type="button" class="family-device" data-record-id="14">JA-14</button> <button type="button" class="family-device" data-record-id="16">JA-16</button> <button type="button" class="family-device" data-record-id="17">JA-17</button> <button type="button" class="family-device" data-record-id="19">JA-19</button> <button type="button" class="family-device" data-record-id="23">JA-23</button></td></tr><tr><th scope="row">Communication and synchronization</th><td><button type="button" class="family-device" data-record-id="8">JA-08</button> <button type="button" class="family-device" data-record-id="18">JA-18</button></td></tr><tr><th scope="row">Distributed intelligence</th><td><button type="button" class="family-device" data-record-id="12">JA-12</button> <button type="button" class="family-device" data-record-id="15">JA-15</button></td></tr></tbody></table></section><section id="archive-reference-index" class="archive-index" hidden><div class="record-heading"><button type="button" class="index-back">← Archive</button><h2 tabindex="-1">Archaeological References</h2></div><div id="archive-reference-entries"></div></section>
 <article id="record" aria-labelledby="record-title" hidden>
 <div class="record-heading">
 <button type="button" id="close">← Archive</button>

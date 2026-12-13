@@ -1206,9 +1206,9 @@ async function switchArchiveView(outgoing,incoming,update) {
     await Promise.all(fades.map(animation => animation.finished));
     update();
     for (const animation of fades) animation.cancel();
-    await incoming.animate([{opacity:0},{opacity:1}],{
+    incoming.animate([{opacity:0},{opacity:1}],{
       duration:450,easing:'cubic-bezier(.22,.61,.36,1)',fill:'backwards'
-    }).finished;
+    });
   } finally {
     for (const animation of fades) animation.cancel();
     switchingArchiveView = false;

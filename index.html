@@ -1167,7 +1167,27 @@ function showRecord(position) {
   get('record-title').focus({preventScroll:true});
   panel.scrollTop = 0;
 }
-cards.forEach((card, position) => card.addEventListener('click', () => showRecord(position)));
+let switchingArchiveView = false;
+async function switchArchiveView(outgoing,incoming,update) {
+  if (switchingArchiveView) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || typeof outgoing.animate !== 'function') {
+    update();
+    return;
+  }
+  switchingArchiveView = true;
+  try {
+    const fadeOut = outgoing.animate([{opacity:1},{opacity:0}],{duration:180,easing:'ease-in',fill:'forwards'});
+    await fadeOut.finished;
+    fadeOut.cancel();
+    update();
+    await incoming.animate([{opacity:0},{opacity:1}],{duration:300,easing:'ease-out'}).finished;
+  } finally {
+    switchingArchiveView = false;
+  }
+}
+cards.forEach((card, position) => card.addEventListener('click', () =>
+  switchArchiveView(list,detail,() => showRecord(position))
+));
 get('previous').addEventListener('click', () => showRecord(current - 1));
 get('next').addEventListener('click', () => showRecord(current + 1));
 function showList() {
@@ -1177,7 +1197,8 @@ function showList() {
   revealCards();
   cards[current].focus({preventScroll:true});
 }
-get('close').addEventListener('click', showList);
+const returnToArchive = () => switchArchiveView(detail,list,showList);
+get('close').addEventListener('click', returnToArchive);
 openViewer.addEventListener('click', () => {
   const preview = get('record-image');
   image.src = preview.src;
@@ -1224,7 +1245,7 @@ if (location.hash==='#archive') {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && !viewer.open && !detail.hidden && document.body.classList.contains('archive-view') && !document.body.classList.contains('mobile-menu-open')) {
     event.stopImmediatePropagation();
-    showList();
+    returnToArchive();
   }
 }, true);
 })();</script></body></html>

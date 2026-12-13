@@ -563,14 +563,14 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 #jade-archive #close{white-space:nowrap}
 #jade-archive .record-art{margin-bottom:28px}
 #jade-archive:has(#record:not([hidden])){overflow-anchor:none}
-#jade-archive #record-zoom{border-color:transparent!important;text-decoration:underline;text-underline-offset:4px}
+
 #jade-archive #caption{margin-block:24px}
-#jade-archive .record-image-tools{display:flex;justify-content:flex-end;margin-bottom:8px}
-#jade-archive #record-zoom{border:1px solid #53675a;background:#000;min-height:44px;padding:8px 13px;font:12px "Geist Mono",monospace}
+
+
 #jade-archive .record-image-scroll{overflow:auto;overscroll-behavior:contain}
 #jade-archive #record-image{display:block;width:100%;height:auto;margin:0}
-#jade-archive .record-image-scroll.zoomed{max-height:70dvh}
-#jade-archive .zoomed #record-image{width:200%;max-width:none}
+
+
 #jade-archive #record :is(dl,p,.actions){max-width:760px;margin-inline:auto}
 #jade-archive #caption{font-size:clamp(14px,1.3vw,17px)}
 @media(max-width:700px){#jade-archive .record-image-scroll{margin-inline:calc(-1 * clamp(20px,5vw,72px))}}
@@ -587,6 +587,15 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 #jade-archive #record{font-family:"Space Grotesk",Geist,system-ui,sans-serif}
 #jade-archive #record :is(dt,.meta){font-family:"Geist Mono",monospace}
 #jade-archive .intro p{font-size:clamp(16px,2vw,19px)}
+</style><style>
+#jade-archive .record-image-scroll{overflow:hidden;touch-action:pan-y;position:relative}
+#jade-archive .record-image-scroll.is-zoomed{touch-action:none;cursor:grab}
+#jade-archive #record-image{transform-origin:top left;pointer-events:none;user-select:none;-webkit-user-select:none}
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+ #jade-archive .object.reveal-pending:not(:focus-visible){opacity:0;transform:translateY(30px)}
+ #jade-archive .object.reveal-enter{animation:archive-card-enter .7s cubic-bezier(.22,.7,.25,1) both}
+}
+@keyframes archive-card-enter{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 </style></head><body class="home initializing"><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="app-exit" type="button" hidden>EXIT</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div class="archive-content">
 <div id="archive-list"><section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
@@ -594,61 +603,61 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 </section>
 <div class="grid">
 <button class="object" type="button" data-index="0">
-  <img src="/assets/archive/jade-circuit-01.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-01.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Open Loop I</span>
   <span class="card-number">01</span>
   <span class="meta">2888 BCE · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="1">
-  <img src="/assets/archive/jade-circuit-02.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-02.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Open Loop II</span>
   <span class="card-number">02</span>
   <span class="meta">2876 BCE · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="2">
-  <img src="/assets/archive/jade-circuit-03.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-03.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Open Loop III</span>
   <span class="card-number">03</span>
   <span class="meta">2869 BCE · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="3">
-  <img src="/assets/archive/jade-circuit-04.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-04.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Wing Array I</span>
   <span class="card-number">04</span>
   <span class="meta">2854 BCE · Eastern Kiln Workshop</span>
 </button>
 <button class="object" type="button" data-index="5">
-  <img src="/assets/archive/jade-circuit-06.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-06.webp" width="1536" height="1152" alt="" loading="lazy" decoding="async">
   <span class="name">Wing Array II</span>
   <span class="card-number">06</span>
   <span class="meta">2841 BCE · Eastern Kiln Workshop</span>
 </button>
 <button class="object" type="button" data-index="6">
-  <img src="/assets/archive/jade-circuit-07.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-07.webp" width="1536" height="1152" alt="" loading="lazy" decoding="async">
   <span class="name">Red Loop</span>
   <span class="card-number">07</span>
   <span class="meta">2829 BCE · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="7">
-  <img src="/assets/archive/jade-circuit-08.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-08.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Twin Figures I</span>
   <span class="card-number">08</span>
   <span class="meta">2822 BCE · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="8">
-  <img src="/assets/archive/jade-circuit-09.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-09.webp" width="1536" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Twin Figures II</span>
   <span class="card-number">09</span>
   <span class="meta">2817 BCE · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="4">
-  <img src="/assets/archive/jade-circuit-05.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-05.webp" width="1536" height="1536" alt="" loading="lazy" decoding="async">
   <span class="name">Cycle Dial</span>
   <span class="card-number">05</span>
   <span class="meta">2847 BCE · Ridge Observatory Workshop</span>
 </button>
 <button class="object" type="button" data-index="9">
-  <img src="/assets/archive/jade-circuit-10.webp" alt="" loading="lazy" decoding="async">
+  <img src="/assets/archive/jade-circuit-10.webp" width="1536" height="1536" alt="" loading="lazy" decoding="async">
   <span class="name">Cloud Ring</span>
   <span class="card-number">10</span>
   <span class="meta">2810 BCE · Ridge Observatory Workshop</span>
@@ -660,8 +669,7 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 <button type="button" id="close">← Archive</button>
 </div>
 <div class="record-art">
-<div class="record-image-tools"><button id="record-zoom" type="button" aria-controls="record-image-scroll" aria-pressed="false">Zoom in</button></div>
-<div id="record-image-scroll" class="record-image-scroll" role="region" aria-label="Object image" tabindex="0"><img id="record-image" alt="" draggable="false"></div>
+<div id="record-image-scroll" class="record-image-scroll" role="region" aria-label="Object image. Pinch to zoom. With a keyboard, use plus or minus to zoom and arrow keys to pan." tabindex="0"><img id="record-image" alt="" draggable="false"></div>
 </div>
 <dl><div><dt>Type</dt><dd id="type"></dd></div><div><dt>Materials</dt><dd id="materials"></dd></div><div><dt>Date</dt><dd id="date"></dd></div><div><dt>Workshop</dt><dd id="workshop"></dd></div><div><dt>Region</dt><dd>West Liao River Basin</dd></div></dl>
 <p id="caption"></p>
@@ -1002,51 +1010,95 @@ const records = [
 ];
 const cards = [...panel.querySelectorAll('.object')];
 const motionQuery = matchMedia('(max-width:700px) and (prefers-reduced-motion:no-preference)');
-if ('IntersectionObserver' in window && typeof Element.prototype.animate === 'function') {
-  const revealed = new WeakSet();
-  const observer = new IntersectionObserver(entries => {
-    if (!document.body.classList.contains('archive-view') || !motionQuery.matches) return;
-    for (const entry of entries) {
-      if (!entry.isIntersecting || revealed.has(entry.target)) continue;
-      revealed.add(entry.target);
-      observer.unobserve(entry.target);
-      entry.target.animate(
-        [{ opacity:.18, transform:'translateY(22px)' }, { opacity:1, transform:'translateY(0)' }],
-        { duration:480, easing:'cubic-bezier(.22,.7,.25,1)' }
-      );
+const pendingCards = new Set(cards);
+let revealFrame = 0;
+function revealCards() {
+  cancelAnimationFrame(revealFrame);
+  if (!motionQuery.matches || !document.body.classList.contains('archive-view') || list.hidden) return;
+  revealFrame = requestAnimationFrame(() => {
+    const viewport = panel.getBoundingClientRect();
+    for (const card of pendingCards) {
+      const bounds = card.getBoundingClientRect();
+      if (bounds.top > viewport.bottom - 42 || bounds.height === 0) continue;
+      pendingCards.delete(card);
+      card.classList.remove('reveal-pending');
+      if (bounds.bottom > viewport.top) card.classList.add('reveal-enter');
     }
-  }, { root:panel, threshold:.08 });
-  function syncReveals() {
-    observer.disconnect();
-    if (motionQuery.matches && document.body.classList.contains('archive-view')) {
-      for (const card of cards) if (!revealed.has(card)) observer.observe(card);
-    }
-  }
-  let archiveVisible = document.body.classList.contains('archive-view');
-  new MutationObserver(() => {
-    const visible = document.body.classList.contains('archive-view');
-    if (visible === archiveVisible) return;
-    archiveVisible = visible;
-    syncReveals();
-  }).observe(document.body,{attributes:true,attributeFilter:['class']});
-  motionQuery.addEventListener('change',syncReveals);
-  syncReveals();
+  });
 }
-
+cards.forEach(card => card.classList.add('reveal-pending'));
+panel.addEventListener('scroll', revealCards, {passive:true});
+motionQuery.addEventListener('change', revealCards);
+new MutationObserver(revealCards).observe(document.body,{attributes:true,attributeFilter:['class']});
 const get = id => panel.querySelector('#'+id);
 const detail = get('record');
 const list = get('archive-list');
 const imageScroll = get('record-image-scroll');
-const zoom = get('record-zoom');
+const image = get('record-image');
 let listScroll = 0;
-function setZoom(active) {
-  imageScroll.classList.toggle('zoomed', active);
-  zoom.setAttribute('aria-pressed', String(active));
-  zoom.textContent = active ? 'Zoom out' : 'Zoom in';
-  imageScroll.scrollLeft = active ? (imageScroll.scrollWidth - imageScroll.clientWidth) / 2 : 0;
-  imageScroll.scrollTop = active ? (imageScroll.scrollHeight - imageScroll.clientHeight) / 2 : 0;
+let scale = 1, imageX = 0, imageY = 0;
+let gesture;
+const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+function paintZoom() {
+  imageX = clamp(imageX, imageScroll.clientWidth * (1-scale), 0);
+  imageY = clamp(imageY, imageScroll.clientHeight * (1-scale), 0);
+  image.style.transform = 'translate(' + imageX + 'px,' + imageY + 'px) scale(' + scale + ')';
+  imageScroll.classList.toggle('is-zoomed', scale > 1);
 }
-zoom.addEventListener('click', () => setZoom(zoom.getAttribute('aria-pressed') !== 'true'));
+function zoomAt(next, x, y, previousX=x, previousY=y) {
+  const ratio = next / scale;
+  imageX = x - (previousX-imageX)*ratio;
+  imageY = y - (previousY-imageY)*ratio;
+  scale = next;
+  paintZoom();
+}
+function touchGeometry(touches) {
+  const box = imageScroll.getBoundingClientRect();
+  const first = touches[0], second = touches[1];
+  return second ? {
+    x:(first.clientX+second.clientX)/2-box.left,
+    y:(first.clientY+second.clientY)/2-box.top,
+    distance:Math.hypot(first.clientX-second.clientX,first.clientY-second.clientY)
+  } : {x:first.clientX-box.left,y:first.clientY-box.top,distance:0};
+}
+imageScroll.addEventListener('touchstart', event => {
+  gesture = touchGeometry(event.touches);
+  if (gesture.distance && event.cancelable) event.preventDefault();
+}, {passive:false});
+imageScroll.addEventListener('touchmove', event => {
+  const point = touchGeometry(event.touches);
+  if (gesture && (point.distance || scale>1)) {
+    if (event.cancelable) event.preventDefault();
+    const next = point.distance && gesture.distance ? clamp(scale*point.distance/gesture.distance,1,4) : scale;
+    zoomAt(next,point.x,point.y,gesture.x,gesture.y);
+  }
+  gesture = point;
+}, {passive:false});
+imageScroll.addEventListener('touchend', event => {gesture=event.touches.length?touchGeometry(event.touches):undefined});
+imageScroll.addEventListener('touchcancel', () => {gesture=undefined});
+imageScroll.addEventListener('dblclick', event => {
+  const bounds = imageScroll.getBoundingClientRect();
+  zoomAt(scale>1?1:2,event.clientX-bounds.left,event.clientY-bounds.top);
+});
+imageScroll.addEventListener('wheel', event => {
+  if (!event.ctrlKey) return;
+  event.preventDefault();
+  const bounds = imageScroll.getBoundingClientRect();
+  zoomAt(clamp(scale*Math.exp(-event.deltaY*.012),1,4),event.clientX-bounds.left,event.clientY-bounds.top);
+}, {passive:false});
+imageScroll.addEventListener('keydown', event => {
+  const directions = {ArrowLeft:[36,0],ArrowRight:[-36,0],ArrowUp:[0,36],ArrowDown:[0,-36]};
+  if (event.key==='+' || event.key==='=' || event.key==='-') {
+    event.preventDefault();
+    zoomAt(clamp(scale*(event.key==='-'? .8:1.25),1,4),imageScroll.clientWidth/2,imageScroll.clientHeight/2);
+  } else if (scale>1 && directions[event.key]) {
+    event.preventDefault();
+    imageX += directions[event.key][0];
+    imageY += directions[event.key][1];
+    paintZoom();
+  }
+});
+window.addEventListener('resize',paintZoom);
 let current = 0;
 function showRecord(position) {
   current = position;
@@ -1067,7 +1119,9 @@ function showRecord(position) {
   if (detail.hidden) listScroll = panel.scrollTop;
   list.hidden = true;
   detail.hidden = false;
-  setZoom(false);
+  scale = 1;
+  imageX = imageY = 0;
+  paintZoom();
   panel.scrollTop = 0;
   get('record-title').focus({preventScroll:true});
   panel.scrollTop = 0;
@@ -1079,6 +1133,7 @@ function showList() {
   detail.hidden = true;
   list.hidden = false;
   panel.scrollTop = listScroll;
+  revealCards();
   cards[current].focus({preventScroll:true});
 }
 get('close').addEventListener('click', showList);

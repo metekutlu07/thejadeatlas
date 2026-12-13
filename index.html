@@ -1177,45 +1177,39 @@ function showRecord(position) {
   get('record-title').focus({preventScroll:true});
   panel.scrollTop = 0;
 }
+const archiveContent = panel.querySelector('.archive-content');
 let switchingArchiveView = false;
-async function switchArchiveView(outgoing,incoming,update) {
+let enteringArchiveView;
+async function switchArchiveView(update) {
   if (switchingArchiveView) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || typeof outgoing.animate !== 'function') {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || typeof archiveContent.animate !== 'function') {
+    enteringArchiveView?.cancel();
     update();
     return;
   }
   switchingArchiveView = true;
-  const fades = [];
+  const opacity = getComputedStyle(archiveContent).opacity;
+  enteringArchiveView?.cancel();
+  const fadeOut = archiveContent.animate([{opacity},{opacity:0}],{
+    duration:360,easing:'ease-in-out',fill:'forwards'
+  });
   try {
-    let targets = [outgoing];
-    if (outgoing === list) {
-      const viewport = panel.getBoundingClientRect();
-      targets = [list.querySelector('.intro'), ...cards].map(element => ({
-        element, bounds:element.getBoundingClientRect()
-      })).filter(({bounds}) => bounds.bottom>viewport.top && bounds.top<viewport.bottom)
-        .sort((a,b) => a.bounds.top-b.bounds.top || a.bounds.left-b.bounds.left)
-        .map(({element}) => element);
-      if (!targets.length) targets = [outgoing];
-    }
-    const step = Math.min(42,120/Math.max(1,targets.length-1));
-    for (const [index,target] of targets.entries()) {
-      fades.push(target.animate([{opacity:getComputedStyle(target).opacity},{opacity:0}],{
-        duration:190,delay:index*step,easing:'ease-in',fill:'forwards'
-      }));
-    }
-    await Promise.all(fades.map(animation => animation.finished));
+    await fadeOut.finished;
     update();
-    for (const animation of fades) animation.cancel();
-    incoming.animate([{opacity:0},{opacity:1}],{
-      duration:450,easing:'cubic-bezier(.22,.61,.36,1)',fill:'backwards'
+    archiveContent.style.opacity = '0';
+    fadeOut.cancel();
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    enteringArchiveView = archiveContent.animate([{opacity:0},{opacity:1}],{
+      duration:540,easing:'ease-in-out'
     });
   } finally {
-    for (const animation of fades) animation.cancel();
+    archiveContent.style.removeProperty('opacity');
+    fadeOut.cancel();
     switchingArchiveView = false;
   }
 }
 cards.forEach((card, position) => card.addEventListener('click', () =>
-  switchArchiveView(list,detail,() => showRecord(position))
+  switchArchiveView(() => showRecord(position))
 ));
 get('previous').addEventListener('click', () => showRecord(current - 1));
 get('next').addEventListener('click', () => showRecord(current + 1));
@@ -1226,7 +1220,7 @@ function showList() {
   revealCards();
   cards[current].focus({preventScroll:true});
 }
-const returnToArchive = () => switchArchiveView(detail,list,showList);
+const returnToArchive = () => switchArchiveView(showList);
 get('close').addEventListener('click', returnToArchive);
 openViewer.addEventListener('click', () => {
   const preview = get('record-image');

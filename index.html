@@ -625,6 +625,12 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
   display:block;flex:0 0 40px;width:40px;height:14px;margin:0;
  }
 }
+</style><style>
+#jade-archive .archive-content{opacity:1;transition:opacity 280ms ease-in-out}
+#jade-archive .archive-content.archive-content-hidden{opacity:0}
+@media(prefers-reduced-motion:reduce){
+ #jade-archive .archive-content{transition:none}
+}
 </style></head><body class="home initializing"><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="app-exit" type="button" hidden>EXIT</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div class="archive-content">
 <div id="archive-list"><section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
@@ -1179,32 +1185,31 @@ function showRecord(position) {
 }
 const archiveContent = panel.querySelector('.archive-content');
 let switchingArchiveView = false;
-let enteringArchiveView;
+function fadeArchive(hidden) {
+  return new Promise(resolve => {
+    const finish = event => {
+      if (event && (event.target !== archiveContent || event.propertyName !== 'opacity')) return;
+      clearTimeout(timer);
+      archiveContent.removeEventListener('transitionend',finish);
+      resolve();
+    };
+    const timer = setTimeout(finish,350);
+    archiveContent.addEventListener('transitionend',finish);
+    archiveContent.classList.toggle('archive-content-hidden',hidden);
+  });
+}
 async function switchArchiveView(update) {
   if (switchingArchiveView) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || typeof archiveContent.animate !== 'function') {
-    enteringArchiveView?.cancel();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
     update();
     return;
   }
   switchingArchiveView = true;
-  const opacity = getComputedStyle(archiveContent).opacity;
-  enteringArchiveView?.cancel();
-  const fadeOut = archiveContent.animate([{opacity},{opacity:0}],{
-    duration:360,easing:'ease-in-out',fill:'forwards'
-  });
   try {
-    await fadeOut.finished;
+    await fadeArchive(true);
     update();
-    archiveContent.style.opacity = '0';
-    fadeOut.cancel();
-    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-    enteringArchiveView = archiveContent.animate([{opacity:0},{opacity:1}],{
-      duration:540,easing:'ease-in-out'
-    });
+    await fadeArchive(false);
   } finally {
-    archiveContent.style.removeProperty('opacity');
-    fadeOut.cancel();
     switchingArchiveView = false;
   }
 }

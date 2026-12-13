@@ -725,158 +725,134 @@ body.lab :is(.pixel-values .readout,#z){color:var(--jade-accent)}
 #jade-about .about-lineage .lineage-label{margin-top:12px;font-weight:500}
 #jade-about .about-lineage figcaption{font-size:.82em;color:#91ac9c;margin-top:18px;text-align:left}
 @media(max-width:700px){#jade-about .about-lineage .lineage-branches{gap:10px}#jade-about .about-lineage .about-node{padding:9px 5px}#jade-about .about-lineage .lineage-origin{padding:10px 12px}#jade-about .about-lineage .lineage-fork{height:36px}}
-</style><style>#jade-archive #archaeological-references{max-width:760px;margin:32px auto;color:inherit}#jade-archive #archaeological-references h3{color:var(--specimen-accent,#a7d6bc);font:500 17px/1.4 "Geist Mono",monospace;margin:0 0 12px}#jade-archive .archaeological-entry{border-top:1px solid #425448;padding:18px 0}#jade-archive .archaeological-entry h4{font:500 16px/1.4 "Geist Mono",monospace;color:#e3ebe4;margin:0 0 5px}#jade-archive .reference-location,#jade-archive .reference-note,#jade-archive .archaeological-entry a{color:#91ac9c;font-size:.88em}#jade-archive .archaeological-entry p{font-size:var(--specimen-body,15px);margin:8px 0}#jade-archive .archaeological-entry a{text-decoration:underline;text-underline-offset:3px}</style><style>#jade-archive .archive-index-nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 32px}#jade-archive .archive-index-nav a,#jade-archive .family-device{display:inline-block;border:1px solid #425448;padding:8px 12px;color:#a7d6bc;background:transparent;font:inherit;cursor:pointer}#jade-archive .archive-index{margin:65px auto 35px;max-width:1000px;scroll-margin-top:24px}#jade-archive .archive-index h2{color:#a7d6bc;font:400 clamp(22px,3vw,34px)/1.3 "Geist Mono",monospace}#jade-archive .archive-index table{width:100%;border-collapse:collapse;font:inherit}#jade-archive .archive-index th,#jade-archive .archive-index td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #425448}#jade-archive .archive-index th{font-weight:500}#jade-archive .family-device{margin:2px;padding:4px 8px}#jade-archive .reference-devices{margin-top:10px}#jade-archive #record-vignette[hidden]{display:none!important}#jade-archive .archive-index .archaeological-entry{font-size:15px;line-height:1.6}#jade-archive .archive-index .archaeological-entry a{color:#91ac9c}@media(max-width:600px){#jade-archive .archive-index th,#jade-archive .archive-index td{padding:9px 4px}#jade-archive .family-device{padding:4px}}</style></head><body class="home initializing"><div class="status-bar-edge" aria-hidden="true"></div><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="app-exit" type="button" hidden>EXIT</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div id="archive-curtain" aria-hidden="true"></div><div class="archive-content">
+</style><style>#jade-archive #archaeological-references{max-width:760px;margin:32px auto;color:inherit}#jade-archive #archaeological-references h3{color:var(--specimen-accent,#a7d6bc);font:500 17px/1.4 "Geist Mono",monospace;margin:0 0 12px}#jade-archive .archaeological-entry{border-top:1px solid #425448;padding:18px 0}#jade-archive .archaeological-entry h4{font:500 16px/1.4 "Geist Mono",monospace;color:#e3ebe4;margin:0 0 5px}#jade-archive .reference-location,#jade-archive .reference-note,#jade-archive .archaeological-entry a{color:#91ac9c;font-size:.88em}#jade-archive .archaeological-entry p{font-size:var(--specimen-body,15px);margin:8px 0}#jade-archive .archaeological-entry a{text-decoration:underline;text-underline-offset:3px}</style><style>#jade-archive .archive-index-nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 32px}#jade-archive .archive-index-nav a,#jade-archive .family-device{display:inline-block;border:1px solid #425448;padding:8px 12px;color:#a7d6bc;background:transparent;font:inherit;cursor:pointer}#jade-archive .archive-index{margin:65px auto 35px;max-width:1000px;scroll-margin-top:24px}#jade-archive .archive-index h2{color:#a7d6bc;font:400 clamp(22px,3vw,34px)/1.3 "Geist Mono",monospace}#jade-archive .archive-index table{width:100%;border-collapse:collapse;font:inherit}#jade-archive .archive-index th,#jade-archive .archive-index td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #425448}#jade-archive .archive-index th{font-weight:500}#jade-archive .family-device{margin:2px;padding:4px 8px}#jade-archive .reference-devices{margin-top:10px}#jade-archive #record-vignette[hidden]{display:none!important}#jade-archive .archive-index .archaeological-entry{font-size:15px;line-height:1.6}#jade-archive .archive-index .archaeological-entry a{color:#91ac9c}@media(max-width:600px){#jade-archive .archive-index th,#jade-archive .archive-index td{padding:9px 4px}#jade-archive .family-device{padding:4px}}</style><style>#jade-archive{overflow-anchor:none;scroll-behavior:auto!important}#jade-archive [hidden]{display:none!important}#jade-archive .archive-index{margin:0 auto 35px;padding-top:clamp(20px,4vw,48px)}#jade-archive .archive-index .record-heading{align-items:center;margin-bottom:26px}#jade-archive .archive-index h2{margin:0;outline:none}#jade-archive .archaeological-entry:has(.reference-photo){display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:18px;align-items:start}#jade-archive .reference-photo{display:block;text-decoration:none!important}#jade-archive .reference-photo img{width:100%;height:auto;max-height:160px;object-fit:contain;display:block}#jade-archive .reference-photo small{display:block;font-size:10px;line-height:1.3;margin-top:5px}#jade-archive .reference-devices{grid-column:1/-1}#jade-archive .reference-copy{min-width:0}#jade-archive .object .name{margin-bottom:0}@media(max-width:600px){#jade-archive .archaeological-entry:has(.reference-photo){grid-template-columns:90px minmax(0,1fr);gap:12px}}</style></head><body class="home initializing"><div class="status-bar-edge" aria-hidden="true"></div><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="app-exit" type="button" hidden>EXIT</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div id="archive-curtain" aria-hidden="true"></div><div class="archive-content">
 <div id="archive-list"><section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
 <p>A catalogue of imagined computing objects from the West Liao River Basin, in a world where Hongshan jade carving developed into a technology for computation.</p>
-</section><div class="archive-index-nav"><a href="#archive-families">Technological Families ↓</a><a href="#archive-reference-index">Archaeological References ↓</a></div>
+</section><div class="archive-index-nav"><a href="#archive-families">Technological Families →</a><a href="#archive-reference-index">Archaeological References →</a></div>
 <div class="grid">
 <button class="object" type="button" data-index="0">
   <img src="/assets/archive/ja-00-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Cloud-Hooked Optical Core</span>
   <span class="card-number">JA-00</span>
-  <span class="meta">Central optical processor</span>
 </button>
 <button class="object" type="button" data-index="1">
   <img src="/assets/archive/ja-01-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Dragon Photonic Capacitor</span>
   <span class="card-number">JA-01</span>
-  <span class="meta">Optical energy storage and distribution device</span>
 </button>
 <button class="object" type="button" data-index="2">
   <img src="/assets/archive/ja-02-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Twin-Owl Logic Gate</span>
   <span class="card-number">JA-02</span>
-  <span class="meta">Optical signal comparison device</span>
 </button>
 <button class="object" type="button" data-index="3">
   <img src="/assets/archive/ja-03-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Serpentine Dragon Memory Tablet</span>
   <span class="card-number">JA-03</span>
-  <span class="meta">Optical memory device</span>
 </button>
 <button class="object" type="button" data-index="4">
   <img src="/assets/archive/ja-04-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Cicada Clock</span>
   <span class="card-number">JA-04</span>
-  <span class="meta">Acoustic-optical synchronization device</span>
 </button>
 <button class="object" type="button" data-index="5">
   <img src="/assets/archive/ja-05-thumb.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async">
   <span class="name">Celestial Astrolabe</span>
   <span class="card-number">JA-05</span>
-  <span class="meta">Astronomical observation and calendar device</span>
 </button>
 <button class="object" type="button" data-index="6">
   <img src="/assets/archive/ja-06-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Red Dragon Mainboard</span>
   <span class="card-number">JA-06</span>
-  <span class="meta">Central processing and coordination device</span>
 </button>
 <button class="object" type="button" data-index="7">
   <img src="/assets/archive/ja-07-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Nine-Ring Owl Processor</span>
   <span class="card-number">JA-07</span>
-  <span class="meta">Parallel optical processing device</span>
 </button>
 <button class="object" type="button" data-index="8">
   <img src="/assets/archive/ja-08-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Dragon-Owl Synchronization Device</span>
   <span class="card-number">JA-08</span>
-  <span class="meta">Optical signal synchronization device</span>
 </button>
 <button class="object" type="button" data-index="9">
   <img src="/assets/archive/ja-09-thumb.webp" width="1200" height="1200" alt="" loading="lazy" decoding="async">
   <span class="name">Cloud-Dragon Resonator</span>
   <span class="card-number">JA-09</span>
-  <span class="meta">Optical frequency regulation device</span>
 </button>
 <button class="object" type="button" data-index="10">
   <img src="/assets/archive/ja-10-thumb.webp" width="1152" height="864" alt="" loading="lazy" decoding="async">
   <span class="name">Concentric Dragon Processor</span>
   <span class="card-number">JA-10</span>
-  <span class="meta">Multilayer optical processing device</span>
 </button>
 <button class="object" type="button" data-index="11">
   <img src="/assets/archive/ja-11-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Cloud-Crested Memory Matrix</span>
   <span class="card-number">JA-11</span>
-  <span class="meta">Optical memory organization and retrieval device</span>
 </button>
 <button class="object" type="button" data-index="12">
   <img src="/assets/archive/ja-12-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Openwork Dragon Lattice</span>
   <span class="card-number">JA-12</span>
-  <span class="meta">Distributed optical processing device</span>
 </button>
 <button class="object" type="button" data-index="13">
   <img src="/assets/archive/ja-13-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Four-Bridge Dragon Processor</span>
   <span class="card-number">JA-13</span>
-  <span class="meta">Multidirectional optical processing device</span>
 </button>
 <button class="object" type="button" data-index="14">
   <img src="/assets/archive/ja-14-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Four-Vortex Computational Matrix</span>
   <span class="card-number">JA-14</span>
-  <span class="meta">Multidirectional signal transformation device</span>
 </button>
 <button class="object" type="button" data-index="15">
   <img src="/assets/archive/ja-15-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Continuous Cloud Matrix</span>
   <span class="card-number">JA-15</span>
-  <span class="meta">Decentralized optical communication network</span>
 </button>
 <button class="object" type="button" data-index="16">
   <img src="/assets/archive/ja-16-thumb.webp" width="1200" height="900" alt="" loading="lazy" decoding="async">
   <span class="name">Crowned Dragon Processor</span>
   <span class="card-number">JA-16</span>
-  <span class="meta">Optical image processing device</span>
 </button>
 <button class="object" type="button" data-index="17">
   <img src="/assets/archive/ja-17-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Triple-Totem Processor</span>
   <span class="card-number">JA-17</span>
-  <span class="meta">Sequential optical processing device</span>
 </button>
 <button class="object" type="button" data-index="18">
   <img src="/assets/archive/ja-18-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Dragon-Phoenix Transceiver</span>
   <span class="card-number">JA-18</span>
-  <span class="meta">Long-distance optical communication device</span>
 </button>
 <button class="object" type="button" data-index="19">
   <img src="/assets/archive/ja-19-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Twin-Scroll Optical Processor</span>
   <span class="card-number">JA-19</span>
-  <span class="meta">Reciprocal optical processing device</span>
 </button>
 <button class="object" type="button" data-index="20">
   <img src="/assets/archive/ja-20-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Collective Owl Processor</span>
   <span class="card-number">JA-20</span>
-  <span class="meta">Collective optical perception device</span>
 </button>
 <button class="object" type="button" data-index="21">
   <img src="/assets/archive/ja-21-thumb.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
   <span class="name">Zoomorphic Memory Matrix</span>
   <span class="card-number">JA-21</span>
-  <span class="meta">Semantic memory and information retrieval device</span>
 </button>
 <button class="object" type="button" data-index="22">
   <img src="/assets/archive/ja-22-thumb.webp" width="1024" height="768" alt="" loading="lazy" decoding="async">
   <span class="name">Avian-Core Motherboard</span>
   <span class="card-number">JA-22</span>
-  <span class="meta">Optical power regulation and signal distribution device</span>
 </button>
 <button class="object" type="button" data-index="23">
   <img src="/assets/archive/ja-23-thumb.webp" width="1024" height="768" alt="" loading="lazy" decoding="async">
   <span class="name">Twin-Dragon Optical Processor</span>
   <span class="card-number">JA-23</span>
-  <span class="meta">Dual-spectrum optical processing device</span>
 </button>
-</div><section id="archive-families" class="archive-index"><h2>Technological Families</h2><table><thead><tr><th>Technological family</th><th>Devices</th></tr></thead><tbody><tr><th scope="row">Energy and resonance</th><td><button type="button" class="family-device" data-record-id="1">JA-01</button> <button type="button" class="family-device" data-record-id="4">JA-04</button> <button type="button" class="family-device" data-record-id="9">JA-09</button> <button type="button" class="family-device" data-record-id="22">JA-22</button></td></tr><tr><th scope="row">Perception and observation</th><td><button type="button" class="family-device" data-record-id="5">JA-05</button> <button type="button" class="family-device" data-record-id="20">JA-20</button></td></tr><tr><th scope="row">Memory and knowledge</th><td><button type="button" class="family-device" data-record-id="3">JA-03</button> <button type="button" class="family-device" data-record-id="11">JA-11</button> <button type="button" class="family-device" data-record-id="21">JA-21</button></td></tr><tr><th scope="row">Processing and transformation</th><td><button type="button" class="family-device" data-record-id="0">JA-00</button> <button type="button" class="family-device" data-record-id="2">JA-02</button> <button type="button" class="family-device" data-record-id="6">JA-06</button> <button type="button" class="family-device" data-record-id="7">JA-07</button> <button type="button" class="family-device" data-record-id="10">JA-10</button> <button type="button" class="family-device" data-record-id="13">JA-13</button> <button type="button" class="family-device" data-record-id="14">JA-14</button> <button type="button" class="family-device" data-record-id="16">JA-16</button> <button type="button" class="family-device" data-record-id="17">JA-17</button> <button type="button" class="family-device" data-record-id="19">JA-19</button> <button type="button" class="family-device" data-record-id="23">JA-23</button></td></tr><tr><th scope="row">Communication and synchronization</th><td><button type="button" class="family-device" data-record-id="8">JA-08</button> <button type="button" class="family-device" data-record-id="18">JA-18</button></td></tr><tr><th scope="row">Distributed intelligence</th><td><button type="button" class="family-device" data-record-id="12">JA-12</button> <button type="button" class="family-device" data-record-id="15">JA-15</button></td></tr></tbody></table></section><section id="archive-reference-index" class="archive-index"><h2>Archaeological References</h2><p class="reference-note">Shared vocabulary of historical forms and comparative motifs. Symbolic readings are interpretive.</p><div id="archive-reference-entries"></div></section>
-</div><article id="record" aria-labelledby="record-title" hidden>
+</div></div><section id="archive-families" class="archive-index" hidden><div class="record-heading"><h2 tabindex="-1">Technological Families</h2><button type="button" class="index-back">← Archive</button></div><table><thead><tr><th>Technological family</th><th>Devices</th></tr></thead><tbody><tr><th scope="row">Energy and resonance</th><td><button type="button" class="family-device" data-record-id="1">JA-01</button> <button type="button" class="family-device" data-record-id="4">JA-04</button> <button type="button" class="family-device" data-record-id="9">JA-09</button> <button type="button" class="family-device" data-record-id="22">JA-22</button></td></tr><tr><th scope="row">Perception and observation</th><td><button type="button" class="family-device" data-record-id="5">JA-05</button> <button type="button" class="family-device" data-record-id="20">JA-20</button></td></tr><tr><th scope="row">Memory and knowledge</th><td><button type="button" class="family-device" data-record-id="3">JA-03</button> <button type="button" class="family-device" data-record-id="11">JA-11</button> <button type="button" class="family-device" data-record-id="21">JA-21</button></td></tr><tr><th scope="row">Processing and transformation</th><td><button type="button" class="family-device" data-record-id="0">JA-00</button> <button type="button" class="family-device" data-record-id="2">JA-02</button> <button type="button" class="family-device" data-record-id="6">JA-06</button> <button type="button" class="family-device" data-record-id="7">JA-07</button> <button type="button" class="family-device" data-record-id="10">JA-10</button> <button type="button" class="family-device" data-record-id="13">JA-13</button> <button type="button" class="family-device" data-record-id="14">JA-14</button> <button type="button" class="family-device" data-record-id="16">JA-16</button> <button type="button" class="family-device" data-record-id="17">JA-17</button> <button type="button" class="family-device" data-record-id="19">JA-19</button> <button type="button" class="family-device" data-record-id="23">JA-23</button></td></tr><tr><th scope="row">Communication and synchronization</th><td><button type="button" class="family-device" data-record-id="8">JA-08</button> <button type="button" class="family-device" data-record-id="18">JA-18</button></td></tr><tr><th scope="row">Distributed intelligence</th><td><button type="button" class="family-device" data-record-id="12">JA-12</button> <button type="button" class="family-device" data-record-id="15">JA-15</button></td></tr></tbody></table></section><section id="archive-reference-index" class="archive-index" hidden><div class="record-heading"><h2 tabindex="-1">Archaeological References</h2><button type="button" class="index-back">← Archive</button></div><p class="reference-note">Shared vocabulary of historical forms and comparative motifs. Symbolic readings are interpretive.</p><div id="archive-reference-entries"></div></section>
+<article id="record" aria-labelledby="record-title" hidden>
 <div class="record-heading">
 <div><span class="meta" id="record-id"></span><h2 id="record-title" tabindex="-1"></h2></div>
 <button type="button" id="close">← Archive</button>
@@ -901,7 +877,7 @@ body.lab :is(.pixel-values .readout,#z){color:var(--jade-accent)}
 <dl id="specimen-fields"></dl>
 <section id="specimen-text" aria-label="Full specimen record"></section><section id="archaeological-references"></section>
 
-<p class="specimen-note">Speculative device. Material origins are proposed geological references, not documented archaeological provenance. The described operations belong to an imagined technological civilization.</p>
+<p class="specimen-note">Speculative device. Material origins are proposed geological references, not documented archaeological provenance. Dimensions and weights are design estimates, not physical measurements. The described operations belong to an imagined technological civilization.</p>
 <div class="actions"><button id="previous" type="button">← Previous</button><button id="next" type="button">Next →</button></div>
 </article></div></section><section id="jade-about" aria-labelledby="about-title" inert><article class="about-content"><div class="about-kicker">RESEARCH / 001</div><h2 id="about-title">From the Jade Age to the Digital Age</h2><p class="about-question">What if jade, rather than silicon, had become the foundational material of computation? What forms of intelligence might have emerged from a civilization in which stone, animals, atmospheric phenomena and celestial bodies belonged to a continuous system of knowledge? Jade Atlas explores the material remains of a history that never happened.</p><p>The Jade Atlas is an experimental research and creation platform investigating the relationships between ancient material cultures and contemporary digital technologies. It takes as its starting point the Neolithic Hongshan culture (4500–3000 BCE), which developed in northeastern China a distinctive language of design through jade craftsmanship and ceremonial architecture.</p><section><div class="about-section-label">01 /</div><h3>Primitive Future</h3><p>Rather than reconstructing the past, the project explores the capacity of ancient systems of design to generate alternative technological futures. By bringing jade craftsmanship into dialogue with microchip manufacturing, it investigates unexpected affinities between archaic and futuristic forms of material organization.</p><figure class="about-lineage"><div class="lineage-origin about-node"><strong>Neolithic material knowledge</strong><small>Hongshan · 4500–3000 BCE</small></div><svg class="lineage-fork" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path class="lineage-real-path" d="M200 0 C200 24 100 15 100 48"/><path class="lineage-parallel-path" d="M200 0 C200 24 300 15 300 48"/></svg><div class="lineage-branches"><div class="lineage-branch lineage-real"><div class="about-node"><strong>Metallurgy</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Mechanical machines</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Electronic circuits</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Silicon computation</strong></div><span class="lineage-label">Our history</span></div><div class="lineage-branch lineage-parallel"><div class="about-node"><strong>Ritual mineral systems</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Optical instruments</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Lithic memory</strong></div><span class="lineage-arrow" aria-hidden="true"></span><div class="about-node"><strong>Jade computation</strong></div><span class="lineage-label">Parallel history</span></div></div><figcaption>Conceptual genealogy of two divergent technological civilizations, rather than a literal historical chronology.</figcaption></figure></section><section><div class="about-section-label">02 /</div><h3>Rocks as Information Media</h3><p><span>From geological formations to ritual objects and silicon processors, mineral matter has served as a medium for recording, transmitting and processing information.</span> <span>Situated within the deep natural history of Liaoning, the research explores the intertwined histories of the organization of matter and the organization of information.</span></p><div class="about-diagram three"><div class="about-node"><strong>Natural information</strong><small>Geological matter</small></div><span class="about-link" aria-hidden="true">→</span><div class="about-node"><strong>Symbolic information</strong><small>Jade artifacts</small></div><span class="about-link" aria-hidden="true">→</span><div class="about-node"><strong>Digital information</strong><small>Silicon processors</small></div></div></section><section><div class="about-section-label">03 /</div><h3>From Artifacts to Worlds</h3><p><span>Combining historical investigation, artificial intelligence, computational modelling and augmented reality, the project develops an experimental methodology structured around four operations: observation, extraction, transformation and speculation.</span> <span>The visual, geometric and material principles of Hongshan artifacts become generative resources for imagining new objects, computational architectures, buildings and urban environments.</span></p><div class="about-diagram four"><div class="about-node"><strong>Observation</strong></div><span class="about-link" aria-hidden="true">→</span><div class="about-node"><strong>Extraction</strong></div><span class="about-link" aria-hidden="true">→</span><div class="about-node"><strong>Transformation</strong></div><span class="about-link" aria-hidden="true">→</span><div class="about-node"><strong>Speculation</strong></div></div></section><section><div class="about-section-label">04 /</div><h3>An Evolving Research Platform</h3><p><span>The Jade Atlas will bring together visual research, material analysis, experimental design, interactive three-dimensional environments and an AI research assistant.</span> <span>Developed in connection with research and teaching at the International Academy of Art of Dalian University of Foreign Languages, the platform will also host an immersive experience and the experimental film From Jade to Silicon.</span></p><p class="about-conclusion">Through this research, we seek not only to render visible the deep material history of northeastern China, but also to explore how this history can actively participate in shaping its future.</p></section><section class="about-technical"><div class="about-section-label">05 /</div><h3>Experimental instrument / 001</h3><p>The Jade Chip is a speculative artifact, not an archaeological object or a functioning processor. Its material assignments and surface geometry are interpretive. The sonification uses representative vibrational reference bands transposed down 36 octaves, not measurements of the depicted object.</p></section><footer class="about-credit">Project Director: Mete Kutlu</footer></article></section><main><div class="layout"><aside class="side off" id="left"><div class="label">CHROMATIC ANALYSIS</div><div class="sample-meta">4 × 100 · 140 × 140 px</div><div class="grid" id="grid"></div><div class="label">PIXEL SAMPLE</div><div class="pixel-sample"><div id="pixel-swatch" class="pixel-swatch" aria-label="Sampled pixel color"></div><div class="pixel-values"><div class="readout" id="hex">—</div><div class="readout" id="rgb">—</div><div class="readout" id="xy">—</div></div></div></aside><div class="lab-viewport"><svg class="lab-calibration-grid" aria-hidden="true"></svg><div class="lab-scale" aria-label="Nominal artifact width">740 mm</div><div class="mobile-crosshair" aria-hidden="true"><i class="cross-up"></i><i class="cross-down"></i><i class="cross-left"></i><i class="cross-right"></i></div><div class="lab-rulers" aria-hidden="true"><div class="ruler-top"></div><div class="ruler-bottom"></div><div class="ruler-left"></div><div class="ruler-right"></div><span class="ruler-x-marker"></span><span class="ruler-y-marker"></span></div><div class="stage"><img id="home-art" src="assets/jade-microchip-color-optimized-black-tiny.jpg" alt="Speculative jade microprocessor" fetchpriority="high" decoding="async"><div id="material-veil" aria-hidden="true"></div><svg id="awakening-dragon-overlay" viewBox="0 0 768 432" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="awakening-dragon-local-clip" clipPathUnits="userSpaceOnUse"><path d="M 100 169 C 87 160 88 143 100 132 Q 105 145 116 135 C 141 113 169 89 207 92 Q 234 92 233 108 Q 242 110 247 119 Q 258 137 269 122 Q 276 122 270 138 Q 265 160 247 159 C 226 157 207 142 184 142 C 149 143 133 176 135 202 C 136 238 161 263 196 265 Q 239 265 240 239 Q 234 224 246 226 C 261 228 276 241 269 258 C 256 289 223 302 194 299 C 137 298 99 259 99 208 Q 97 186 100 169 Z"/></clipPath></defs><image href="assets/jade-microchip-color-optimized-black-tiny.jpg" x="0" y="0" width="768" height="432" preserveAspectRatio="none" clip-path="url(#awakening-dragon-local-clip)"/></svg><img id="art-fallback" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:1;pointer-events:none" src="assets/jade-microchip-color-optimized-black-tiny.jpg"><canvas style="position:relative" id="view" width="1536" height="864" tabindex="0" aria-label="Interactive jade microchip"></canvas></div><div class="lab-explore-instruction">Move the cursor over the Jade Chip to explore its colors, shapes and functions.</div></div><aside class="side off" id="right"><div class="label">OBJECT / 001</div><div class="object-name">Jade Chip</div><div class="object-meta">Ancient optical processor</div><div class="object-meta">West Liao River Basin, Northeast China</div><div class="object-meta">41°17′N · 119°26′E</div><div class="object-meta">c. 3500 BCE · Alternative timeline</div><div class="label">MATERIAL ANALYSIS</div><div class="value" id="mat">—</div><div class="readout" id="formula">—</div><div class="readout" id="material-source">—</div><div class="readout" id="structure">—</div><div class="readout" id="properties">—</div><div class="readout frequency-row"><span>Frequency:</span> <span id="mineral-frequency">—</span></div><div class="label">COMPONENT</div><div class="value" id="component">—</div><div class="note" id="role">—</div><div class="label">SECTION</div><canvas id="profile" width="290" height="120"></canvas><div class="axis-buttons"><button id="horizontal" class="active">HORIZONTAL</button><button id="vertical">VERTICAL</button></div><div class="readout"><span>DEPTH</span> <b id="z">—</b></div><div class="readout" id="mxy">—</div><div class="label">NORMAL FIELD</div><canvas id="vectors" width="290" height="108"></canvas><div class="readout" id="normal-values">—</div><div class="note">Estimated relative geometry, not measured elevations.</div></aside><div id="mobile-analysis-tabs" role="tablist" aria-label="Analysis"><button type="button" role="tab" data-tab="pixel" aria-selected="true">PIXEL</button><button type="button" role="tab" data-tab="object" aria-selected="false">OBJECT</button><button type="button" role="tab" data-tab="material" aria-selected="false">MATERIAL</button><button type="button" role="tab" data-tab="morphology" aria-selected="false">MORPHOLOGY</button></div></div><div class="hint" id="hint">MOVE TO REVEAL THE OBJECT</div><div class="object-caption"><span class="object-index">OBJECT / 001</span><strong class="new-object-title">Jade Chip</strong><p class="caption-copy"><span class="caption-line">A speculative architecture of computation</span> <span class="caption-line">from an alternative Hongshan Neolithic.</span></p></div><div class="research-title"><h2>AI-driven analysis and reinterpretation of Northeast China’s cultural heritage</h2><p>The case of Hongshan jade artifacts</p><p class="credit">Project Director: Mete Kutlu</p></div></main><script>
 window.jadeLegacySound=(()=>{let ctx,master,bed,events,echo,noise,enabled=false,mode='home',lastComp='',lastHit=0,lastPulse=-1,lastScan=-1,next=0,step=0,cycle=0;const button=document.getElementById('sound-toggle');function label(t){button.textContent=t;button.setAttribute('aria-pressed',String(enabled))}function init(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error('Web Audio unavailable');ctx=new AC();master=ctx.createGain();master.gain.value=0;const limiter=ctx.createDynamicsCompressor();limiter.threshold.value=-16;limiter.ratio.value=5;master.connect(limiter);limiter.connect(ctx.destination);bed=ctx.createGain();bed.gain.value=.45;bed.connect(master);events=ctx.createGain();events.gain.value=.9;events.connect(master);echo=ctx.createGain();echo.gain.value=.28;const delay=ctx.createDelay(2),fb=ctx.createGain(),lp=ctx.createBiquadFilter();delay.delayTime.value=.43;fb.gain.value=.37;lp.type='lowpass';lp.frequency.value=1850;echo.connect(delay);delay.connect(lp);lp.connect(fb);fb.connect(delay);lp.connect(master);const n=ctx.sampleRate*2;noise=ctx.createBuffer(1,n,ctx.sampleRate);let d=noise.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;for(const [freq,amp,rate] of [[55,.042,.093],[82.4,.022,.13],[137.1,.009,.071]]){let o=ctx.createOscillator(),g=ctx.createGain(),l=ctx.createOscillator(),lg=ctx.createGain();o.frequency.value=freq;g.gain.value=amp*.53;l.frequency.value=rate;lg.gain.value=amp*.45;l.connect(lg);lg.connect(g.gain);o.connect(g);g.connect(bed);o.start();l.start()}}function output(p){let a=ctx.createGain();if(ctx.createStereoPanner){let q=ctx.createStereoPanner();q.pan.value=Math.max(-.9,Math.min(.9,p));a.connect(q);q.connect(events);q.connect(echo);a.cleanup=()=>{a.disconnect();q.disconnect()}}else{a.connect(events);a.connect(echo);a.cleanup=()=>a.disconnect()}return a}function strike(freqs,duration,amp,p=0,offset=0){if(!enabled||ctx.state!=='running')return;let t=ctx.currentTime+offset,dest=output(p);let remaining=freqs.length;freqs.forEach((hz,i)=>{let o=ctx.createOscillator(),g=ctx.createGain(),a=amp/(1+i*.85),end=t+duration/(1+i*.28);o.type='sine';o.frequency.setValueAtTime(hz*(i===0?1.005:1.012),t);o.frequency.exponentialRampToValueAtTime(hz,t+.09);g.gain.setValueAtTime(.00001,t);g.gain.exponentialRampToValueAtTime(a,t+.009+i*.003);g.gain.exponentialRampToValueAtTime(a*.3,t+.095);g.gain.exponentialRampToValueAtTime(.00001,end);o.connect(g);g.connect(dest);o.start(t);o.stop(end+.02);o.onended=()=>{o.disconnect();g.disconnect();if(--remaining===0)dest.cleanup()}})}function stone(f,amp,p,offset=0){strike([f,f*1.493,f*2.117,f*2.79],2.1,amp,p,offset)}function grain(p,amp=.012){if(!enabled||ctx.state!=='running')return;const t=ctx.currentTime,src=ctx.createBufferSource(),bp=ctx.createBiquadFilter(),g=ctx.createGain(),dest=output(p);src.buffer=noise;bp.type='bandpass';bp.frequency.value=1100+Math.random()*1700;bp.Q.value=12;g.gain.setValueAtTime(.00001,t);g.gain.exponentialRampToValueAtTime(amp,t+.008);g.gain.exponentialRampToValueAtTime(.00001,t+.11);src.connect(bp);bp.connect(g);g.connect(dest);src.start(t,Math.random()*1.7,.12);src.onended=()=>{src.disconnect();bp.disconnect();g.disconnect();dest.cleanup()}}async function toggle(){try{if(enabled){enabled=false;touchSample=null;master.gain.setTargetAtTime(0,ctx.currentTime,.12);label('SOUND OFF');return}if(!ctx)init();await ctx.resume();enabled=true;master.gain.setTargetAtTime(.62,ctx.currentTime,.4);next=ctx.currentTime+.25;step=0;cycle=0;label('SOUND ON');stone(164,.075,-.25);stone(246,.045,.36,.48)}catch(e){console.error(e);label('SOUND UNAVAILABLE')}}if(new URLSearchParams(location.search).get('sound')==='legacy')button.addEventListener('click',toggle);document.addEventListener('visibilitychange',()=>{if(!ctx)return;if(document.hidden){master.gain.setTargetAtTime(0,ctx.currentTime,.1)}else if(enabled){ctx.resume().catch(()=>{});master.gain.setTargetAtTime(.62,ctx.currentTime,.25);next=ctx.currentTime+.5}});function state(m){mode=m;lastPulse=-1;lastScan=-1;lastComp='';if(!enabled)return;bed.gain.setTargetAtTime(m==='intelligence'?.6:.42,ctx.currentTime,.5);next=ctx.currentTime+.5;step=0;stone(m==='home'?164:219,.045,0)}function component(id,material,x){if(!enabled||!id||id===lastComp)return;const t=ctx.currentTime;if(t-lastHit<.32)return;lastComp=id;lastHit=t;const p=x/1536*2-1;if(/amber/i.test(material))strike([531,795,1137],.95,.052,p);else if(/cinnabar|carnelian/i.test(material))strike([184,376,597],.38,.068,p);else stone(328,.055,p)}const motifs=[[164,0,246,328,0,219,0,0],[219,328,0,369,246,0,0,0],[137,0,274,411,328,0,219,0]];const intervals=[.68,.46,.74,.38,1.12,.62,1.25,2.1];function tick(m,t){if(!enabled||document.hidden||ctx.state!=='running')return;let now=ctx.currentTime;if(now>=next){let motif=motifs[cycle%motifs.length],f=motif[step];if(f){let p=Math.sin((step+cycle)*1.8)*.68;stone(f,m==='home'?.055:.035,p);if(step===3)strike([f*2.01,f*3.13],1.2,.018,-p,.16)}next=now+intervals[step]*(.9+Math.random()*.22);step++;if(step===8){step=0;cycle++;next+=.6+Math.random()*1.2}}if(m==='vision'){let phase=t%10.2,k=Math.floor(t*7);if(phase<5.9&&k!==lastScan){lastScan=k;let p=phase/5.9*2-1;grain(p);if(k%5===0)strike([740,1118],.31,.026,p)}}else if(m==='intelligence'){let phase=t%15,k=Math.floor(t*4);if(k!==lastPulse&&phase>2&&phase<12){lastPulse=k;let p=Math.sin(phase*1.3)*.65;strike([410+(k%5)*41,820+(k%5)*82],.38,.034,p);if(k%4===0)stone(164+(k%3)*27,.032,-p)}}}return{state,component,tick,awakening(kind){if(!enabled||!ctx||ctx.state!=='running')return;if(kind==='found')strike([440,660,1100],.65,.065,-.45);if(kind==='activate'){strike([110,220,331],1.7,.12,-.4);strike([330,495,825],1.4,.07,0,.45);strike([550,825,1320],1.3,.055,.4,.95)}if(kind==='scan'){grain(-.7);strike([660,990],1.1,.035,0)}if(kind==='complete')strike([220,440,660,880],1.8,.06,0)}}})();
@@ -1229,6 +1205,14 @@ const records = [
       [
         "Materials",
         "Dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou)."
+      ],
+      [
+        "Dimensions",
+        "740 × 416 × 25 mm"
+      ],
+      [
+        "Weight",
+        "14.7 kg"
       ]
     ],
     "size": [
@@ -1251,6 +1235,14 @@ const records = [
       [
         "Materials",
         "Green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou)."
+      ],
+      [
+        "Dimensions",
+        "660 × 370 × 24 mm"
+      ],
+      [
+        "Weight",
+        "10.1 kg"
       ]
     ],
     "size": [
@@ -1273,6 +1265,14 @@ const records = [
       [
         "Materials",
         "Grey-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou)."
+      ],
+      [
+        "Dimensions",
+        "700 × 395 × 24 mm"
+      ],
+      [
+        "Weight",
+        "13.9 kg"
       ]
     ],
     "size": [
@@ -1295,6 +1295,14 @@ const records = [
       [
         "Materials",
         "Dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou)."
+      ],
+      [
+        "Dimensions",
+        "690 × 390 × 29 mm"
+      ],
+      [
+        "Weight",
+        "16.5 kg"
       ]
     ],
     "size": [
@@ -1317,6 +1325,14 @@ const records = [
       [
         "Materials",
         "Celadon and dark-green nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), rock crystal, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "680 × 385 × 30 mm"
+      ],
+      [
+        "Weight",
+        "15.0 kg"
       ]
     ],
     "size": [
@@ -1339,6 +1355,14 @@ const records = [
       [
         "Materials",
         "Celadon, dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), rock crystal, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "510 × 510 × 38 mm"
+      ],
+      [
+        "Weight",
+        "18.1 kg"
       ]
     ],
     "size": [
@@ -1361,6 +1385,14 @@ const records = [
       [
         "Materials",
         "Dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), red amber, carnelian, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "720 × 540 × 32 mm"
+      ],
+      [
+        "Weight",
+        "25.1 kg"
       ]
     ],
     "size": [
@@ -1383,6 +1415,14 @@ const records = [
       [
         "Materials",
         "Forest-green nephrite (Xiuyan, Liaoning), golden and reddish-brown amber (Fushun, Liaoning), copper and gold."
+      ],
+      [
+        "Dimensions",
+        "740 × 415 × 28 mm"
+      ],
+      [
+        "Weight",
+        "16.2 kg"
       ]
     ],
     "size": [
@@ -1405,6 +1445,14 @@ const records = [
       [
         "Materials",
         "Pale-green and cream-white nephrite (Xiuyan, Liaoning), golden and crimson amber, carnelian, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "700 × 395 × 25 mm"
+      ],
+      [
+        "Weight",
+        "15.2 kg"
       ]
     ],
     "size": [
@@ -1427,6 +1475,14 @@ const records = [
       [
         "Materials",
         "Cream-white and pale-green nephrite (Xiuyan, Liaoning), gold."
+      ],
+      [
+        "Dimensions",
+        "420 × 420 × 20 mm"
+      ],
+      [
+        "Weight",
+        "8.2 kg"
       ]
     ],
     "size": [
@@ -1449,6 +1505,14 @@ const records = [
       [
         "Materials",
         "Olive-green nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), rock crystal, cinnabar (Wanshan, Guizhou), copper and gold."
+      ],
+      [
+        "Dimensions",
+        "590 × 445 × 27 mm"
+      ],
+      [
+        "Weight",
+        "14.8 kg"
       ]
     ],
     "size": [
@@ -1471,6 +1535,14 @@ const records = [
       [
         "Materials",
         "Dark-green nephrite (Xiuyan, Liaoning), golden and crimson amber, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "650 × 490 × 25 mm"
+      ],
+      [
+        "Weight",
+        "16.0 kg"
       ]
     ],
     "size": [
@@ -1493,6 +1565,14 @@ const records = [
       [
         "Materials",
         "Pale-green and cream-white nephrite (Xiuyan, Liaoning), copper."
+      ],
+      [
+        "Dimensions",
+        "540 × 405 × 23 mm"
+      ],
+      [
+        "Weight",
+        "6.1 kg"
       ]
     ],
     "size": [
@@ -1515,6 +1595,14 @@ const records = [
       [
         "Materials",
         "Pale-green and cream-white nephrite (Xiuyan, Liaoning), copper."
+      ],
+      [
+        "Dimensions",
+        "470 × 355 × 22 mm"
+      ],
+      [
+        "Weight",
+        "3.8 kg"
       ]
     ],
     "size": [
@@ -1537,6 +1625,14 @@ const records = [
       [
         "Materials",
         "Olive-green nephrite (Xiuyan, Liaoning), copper."
+      ],
+      [
+        "Dimensions",
+        "510 × 385 × 23 mm"
+      ],
+      [
+        "Weight",
+        "7.3 kg"
       ]
     ],
     "size": [
@@ -1559,6 +1655,14 @@ const records = [
       [
         "Materials",
         "Olive-green nephrite (Xiuyan, Liaoning), copper."
+      ],
+      [
+        "Dimensions",
+        "620 × 465 × 21 mm"
+      ],
+      [
+        "Weight",
+        "6.9 kg"
       ]
     ],
     "size": [
@@ -1581,6 +1685,14 @@ const records = [
       [
         "Materials",
         "Pale-green nephrite (Xiuyan, Liaoning), golden and crimson amber, gold."
+      ],
+      [
+        "Dimensions",
+        "660 × 495 × 28 mm"
+      ],
+      [
+        "Weight",
+        "18.2 kg"
       ]
     ],
     "size": [
@@ -1603,6 +1715,14 @@ const records = [
       [
         "Materials",
         "Dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou)."
+      ],
+      [
+        "Dimensions",
+        "740 × 415 × 27 mm"
+      ],
+      [
+        "Weight",
+        "17.6 kg"
       ]
     ],
     "size": [
@@ -1625,6 +1745,14 @@ const records = [
       [
         "Materials",
         "Grey-green and dark-green nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), cinnabar (Wanshan, Guizhou), copper."
+      ],
+      [
+        "Dimensions",
+        "820 × 460 × 26 mm"
+      ],
+      [
+        "Weight",
+        "17.2 kg"
       ]
     ],
     "size": [
@@ -1647,6 +1775,14 @@ const records = [
       [
         "Materials",
         "Cream-white and dark-green nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), crimson mineral inlays, bronze and gold."
+      ],
+      [
+        "Dimensions",
+        "650 × 365 × 24 mm"
+      ],
+      [
+        "Weight",
+        "7.2 kg"
       ]
     ],
     "size": [
@@ -1669,6 +1805,14 @@ const records = [
       [
         "Materials",
         "Pale-green and dark-green nephrite (Xiuyan, Liaoning), cream-white jade, golden amber (Fushun, Liaoning)."
+      ],
+      [
+        "Dimensions",
+        "580 × 325 × 32 mm"
+      ],
+      [
+        "Weight",
+        "11.5 kg"
       ]
     ],
     "size": [
@@ -1691,6 +1835,14 @@ const records = [
       [
         "Materials",
         "Green and cream-white nephrite (Xiuyan, Liaoning), golden and crimson amber, bronze."
+      ],
+      [
+        "Dimensions",
+        "640 × 360 × 29 mm"
+      ],
+      [
+        "Weight",
+        "13.8 kg"
       ]
     ],
     "size": [
@@ -1713,6 +1865,14 @@ const records = [
       [
         "Materials",
         "Celadon, dark-green and cream-white nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), copper and gold."
+      ],
+      [
+        "Dimensions",
+        "700 × 525 × 27 mm"
+      ],
+      [
+        "Weight",
+        "20.2 kg"
       ]
     ],
     "size": [
@@ -1735,6 +1895,14 @@ const records = [
       [
         "Materials",
         "Dark-green nephrite (Xiuyan, Liaoning), golden amber (Fushun, Liaoning), crimson and golden glass, copper and gold."
+      ],
+      [
+        "Dimensions",
+        "650 × 490 × 30 mm"
+      ],
+      [
+        "Weight",
+        "15.7 kg"
       ]
     ],
     "size": [
@@ -1746,6 +1914,7 @@ const records = [
 const archaeologicalSources = ["https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/202008/t20200831_247580.html","https://www.unesco.org/en/articles/archaeological-discovery-hongshan-culture-jade-dragons","https://www.mdpi.com/2076-0752/12/5/206","https://www.mdpi.com/2077-1444/17/3/333","https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1991.52/","https://digitalarchive.npm.gov.tw/Collection/Detail?dep=U&id=52219","https://whc.unesco.org/en/tentativelists/5804/","https://en.chinaculture.org/gb/en_artqa/2004-04/23/content_46834.htm","https://pmc.ncbi.nlm.nih.gov/articles/PMC1449628/"];
 const archaeologicalLibrary = [["C-shaped Jade Dragon","Sanxingtala, Inner Mongolia","One of the emblematic figures of Hongshan culture, the jade dragon has been associated with regenerative forces. Its elongated, curled body suggests a cosmological symbolism of cyclicality, the rhythms of nature and the continuous renewal of cosmic forces.",0],["Pig-Dragon","Niuheliang, Liaoning","Combining an animal head with a tightly coiled body, the pig-dragon is among the most distinctive Hongshan jade figures. Its presence in burials indicates ritual importance; its embryonic silhouette invites readings of gestation, regeneration and the emergence of life.",1],["Serpentine Dragon","Comparative reference: Hongshan jade dragons","The elongated bodies of Hongshan dragons provide a precedent for sinuous compositions. Their curvature evokes continuity and the circulation of natural forces. This serpentine variant is a speculative extension rather than a separate established archaeological type.",0],["S-Shaped Dragon","Comparative reference: Hongshan jade dragons","Opposing curves develop the fluid geometry of Hongshan dragon imagery into a composition of reciprocal movement. The form suggests balance and exchange between complementary forces, but the specific S-shaped type used here is a speculative morphological variant.",0],["Jade Owl","Niuheliang, Liaoning","Owl figures appear among Hongshan ritual ornaments, distinguished by prominent eyes and compact bodies. Their nocturnal vision suggests a symbolic association with darkness, hidden worlds and forms of perception beyond ordinary human vision.",3],["Standing Jade Bird","Hongshan ritual and burial contexts","Simplified avian bodies and folded wings appear in Hongshan animal imagery. The ability of birds to move between earth and sky invites an interpretation of them as intermediaries between terrestrial existence and celestial realms.",8],["Jade Bird of Prey","Niuheliang, Liaoning","Powerful beaks and pronounced wings distinguish raptor imagery. Elevated flight and exceptional vision have inspired interpretations associating these birds with sacred landscapes and celestial realms. The precise meanings of individual forms remain open to interpretation.",3],["Phoenix Wing","Comparative reference: Niuheliang, Liaoning","Hongshan avian imagery includes stylized wings and composite forms. Although identification with the later mythological phoenix is uncertain, the expanded wing evokes flight, celestial movement and passage between different domains of existence.",7],["Jade Cicada","Comparative reference: Hongshan insect ornaments","Insects occur among Hongshan jade carvings. The cicada's emergence from the earth and transformation into a winged adult suggest seasonal rhythms, metamorphosis and regeneration. The specific cicada identification and its original meaning require further archaeological verification.",8],["Jade Hare","Speculative extension of Hongshan animal imagery","The hare's distinctive ears and alert posture evoke sensitivity to environmental changes and the rhythms of living things. Its inclusion extends the Hongshan zoomorphic vocabulary; a securely excavated Hongshan jade hare has not been established for this reference.",8],["Horned Anthropomorphic Figure","Comparative reference: Niuheliang, Liaoning","Human and animal imagery intersect within Hongshan ritual culture. The horned figure extends this vocabulary into a speculative hybrid, suggesting a being capable of mediating between human, animal and cosmic forces. Its specific archaeological prototype remains unconfirmed.",6],["Seated Anthropomorphic Figure","Comparative reference: Hongshan human figures","Human representations in jade and clay form part of Hongshan ceremonial imagery. Their compact bodies invite readings of ritual presence and concentrated attention. The seated form used here is comparative; interpretations involving ancestors or ritual specialists remain hypotheses.",7],["Horned Mask","Freer Gallery of Art, F1991.52 (comparative example)","Mask-like jade pendants combine pierced openings and abstract animal features. The Freer example has been interpreted as an elite status symbol. Its composite imagery invites readings of transformation and perception beyond the human form.",4],["Hooked-Cloud Plaque","Niuheliang and Hutougou, Liaoning","Characterized by swirling contours, curved hooks and carved openings, these plaques constitute a distinctive form of Hongshan jade craftsmanship. Their imagery has been interpreted in relation to celestial phenomena, birds of prey, animal figures and other natural forms, although their precise meaning remains debated.",5],["Bi Disc","Hongshan burial contexts","The perforated jade disc transforms a simple geometric figure into a ceremonial object. Its circular form and central opening invite readings of completeness, continuity and the celestial sphere. The explicit association of bi discs with heaven belongs to later Chinese ritual traditions.",2],["Multiple-Ring Ornament","Comparative reference: Hongshan perforated jade ornaments","Linked rings transform individual openings into a continuous composition. Their repetition and shared contours suggest unity, interdependence and the organization of multiple elements within a larger whole. The precise archaeological counterpart for each assembly remains to be verified.",2],["Figure-Eight Ornament","Comparative reference: linked jade rings","Two connected circular openings create a continuous double-lobed geometry. The form evokes reciprocity, balance and cyclical movement between complementary domains. Its original symbolic meaning and the specific archaeological prototype remain uncertain.",2],["Comb-Shaped Ornament","Comparative reference: Freer Gallery, F1991.52","Toothed jade plaques combine repeated projections with curved contours and sometimes abstract facial features. The succession of teeth evokes rhythm, repetition and the transformation of an organic figure into a structured geometric sequence.",4],["Spiral Motif","Hongshan hooked-cloud plaques and animal imagery","Curling contours recur within Hongshan jade craftsmanship. Their geometry suggests continuous movement, expansion and return. The spiral can be read as a visual expression of natural rhythms, connecting organic growth with the cyclical movements of the cosmos.",2],["Cylindrical Jade Bead","Comparative reference: Hongshan jade ornaments","Perforated ornaments demonstrate the precision achieved by Neolithic jade workers through grinding, polishing and drilling. Assembled along a common axis, individual mineral elements become ordered sequences, suggesting a material vocabulary of repetition, connection and modular composition.",2],["Zoomorphic Ornament","Hongshan ceremonial burials","Hongshan jade craftsmanship encompasses a wide range of animal figures, including birds, turtles and insects. Their abstraction suggests an intimate relationship between observation of the natural world and ritual imagination, transforming living forms into enduring mineral symbols.",8],["Circular Aperture","Niuheliang and Hutougou, Liaoning","Carved openings are fundamental to Hongshan openwork craftsmanship. Through perforation, absence becomes an active element of design. The interplay between solid matter and empty space suggests passage, connectivity and communication between different domains.",2],["Tiered Architectural Motif","Comparative reference: Niuheliang, Liaoning","Hongshan ceremonial architecture employed raised platforms and monumental stone arrangements. The tiered motif translates this architectural vocabulary into miniature mineral form, evoking hierarchy, ascension and the organization of space between terrestrial and celestial domains.",6],["Winged Ornament","Comparative reference: Hongshan avian imagery","Outstretched wings and symmetrical avian silhouettes transform the animal body into a balanced spatial composition. The winged form suggests movement beyond terrestrial boundaries and mediation between earth, atmosphere and celestial realms.",3]];
 const archaeologicalMap = [[1,5,8,14,15],[1,6,15,17,14],[5,3,14,16],[1,5,14],[9,5,1,14,18],[2,5,9,11,15],[1,5,9,11,10,21,14,15],[2,5,9,12,15,14],[1,5,9,13,14,15],[2,14,19],[1,11,21],[3,14,21,20],[2,14],[2,14],[19,14,18],[14,22],[3,14,23,15],[1,5,8,15,16,14],[1,8,5,16],[4,14,15],[5],[21,8,16,14],[7,9,15,16],[1,2,6,11,24]];
+const referencePhotos={"1":"Hongshan Culture Jade Dragon.jpg","2":"Hongshan Jade Pig-dragon.jpg","3":"Hongshan Culture Jade Dragon.jpg","4":"Hongshan Culture Jade Dragon.jpg","6":"Hongshan Culture Jade Bird.jpg","7":"Hongshan Culture Jade Eagle.jpg","8":"Hongshan Culture Jade Bird.jpg","11":"Hongshan Culture Jade Humanoid Figure.jpg","12":"Hongshan Culture Jade Humanoid Figure.jpg","14":"Neolithic jade ornament, Hongshan Culture, Liaoning,1987.jpg","15":"Hongshan Culture Jade Bi Disc 00.jpg","19":"Neolithic jade ornament, Hongshan Culture, Liaoning,1987.jpg","21":"Hongshan Culture Jade Beast.jpg","22":"Hongshan Culture Jade Bi Disc 00.jpg","24":"Hongshan Culture Jade Bird.jpg"};
 function referenceEntry(id, includeDevices=false){
  const [name,location,copy,source]=archaeologicalLibrary[id-1];
  const item=document.createElement('div');item.className='archaeological-entry';
@@ -1753,7 +1922,9 @@ function referenceEntry(id, includeDevices=false){
  const place=document.createElement('div');place.className='reference-location';place.textContent=location;
  const p=document.createElement('p');p.textContent=copy;
  const link=document.createElement('a');link.href=archaeologicalSources[source];link.target='_blank';link.rel='noopener noreferrer';link.textContent='Reference source ↗';
- item.append(title,place,p,link);
+ const body=document.createElement('div');body.className='reference-copy';body.append(title,place,p,link);
+ const file=referencePhotos[id];if(file){const photo=document.createElement('a');photo.className='reference-photo';photo.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replaceAll(' ','_'));photo.target='_blank';photo.rel='noopener noreferrer';const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.alt='Comparative photograph: '+file.replace(/\.jpg$/i,'');img.src='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file.replaceAll(' ','_'))+'?width=360';img.addEventListener('error',()=>photo.remove(),{once:true});const credit=document.createElement('small');credit.textContent='Comparative image · Wikimedia Commons';photo.append(img,credit);item.append(photo)}
+ item.append(body);
  if(includeDevices){const row=document.createElement('div');row.className='reference-devices';archaeologicalMap.forEach((ids,i)=>{if(ids.includes(id)){const b=document.createElement('button');b.type='button';b.className='family-device';b.dataset.recordId=i;b.textContent='JA-'+String(i).padStart(2,'0');row.append(b)}});item.append(row);}
  return item;
 }
@@ -1793,6 +1964,12 @@ const image = get('viewer-image');
 const viewer = get('record-viewer');
 const openViewer = get('record-view');
 let listScroll = 0;
+let activeIndex = null;
+let recordReturnIndex = null;
+let indexScroll = 0;
+const indexViews = [get('archive-families'),get('archive-reference-index')];
+function resetArchiveTop(){panel.scrollTop=0;panel.scrollTo({top:0,behavior:'instant'});requestAnimationFrame(()=>{panel.scrollTop=0;requestAnimationFrame(()=>{panel.scrollTop=0})});}
+function showIndex(view,restore=false){if(!list.hidden)listScroll=panel.scrollTop;list.hidden=true;detail.hidden=true;indexViews.forEach(v=>v.hidden=v!==view);activeIndex=view;view.querySelector('h2').focus({preventScroll:true});if(restore){panel.scrollTop=indexScroll;requestAnimationFrame(()=>{panel.scrollTop=indexScroll})}else resetArchiveTop();}
 let scale = 1, imageX = 0, imageY = 0;
 let gesture;
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
@@ -1909,15 +2086,16 @@ function showRecord(position) {
   renderArchaeologicalReferences(record);
   get('previous').disabled = position === 0;
   get('next').disabled = position === cards.length - 1;
-  if (detail.hidden) listScroll = panel.scrollTop;
+  if (!list.hidden) {listScroll = panel.scrollTop;recordReturnIndex=null;}
+  else if(activeIndex){recordReturnIndex=activeIndex;indexScroll=panel.scrollTop;}
+  indexViews.forEach(v=>v.hidden=true);activeIndex=null;
   list.hidden = true;
   detail.hidden = false;
   scale = 1;
   imageX = imageY = 0;
   paintZoom();
-  panel.scrollTop = 0;
   get('record-title').focus({preventScroll:true});
-  panel.scrollTop = 0;
+  resetArchiveTop();
 }
 const curtain = get('archive-curtain');
 let switchingArchiveView = false;
@@ -1966,19 +2144,21 @@ get('previous').addEventListener('click', () => goToAdjacentRecord(-1));
 get('next').addEventListener('click', () => goToAdjacentRecord(1));
 function showList() {
   detail.hidden = true;
+  indexViews.forEach(v=>v.hidden=true);activeIndex=null;recordReturnIndex=null;
   list.hidden = false;
   panel.scrollTop = listScroll;
   revealCards();
   cards[current].focus({preventScroll:true});
 }
-const returnToArchive = () => switchArchiveView(showList);
+const returnToArchive = () => switchArchiveView(()=>{if(recordReturnIndex&&!detail.hidden){const view=recordReturnIndex;recordReturnIndex=null;showIndex(view,true)}else showList()});
 for(let id=1;id<=archaeologicalLibrary.length;id++)get('archive-reference-entries').append(referenceEntry(id,true));
-list.addEventListener('click',event=>{
+panel.addEventListener('click',event=>{
  const button=event.target.closest('.family-device');if(!button)return;
  const position=cards.findIndex(card=>Number(card.dataset.index)===Number(button.dataset.recordId));
  if(position>=0)switchArchiveView(()=>showRecord(position),()=>decodeRecordImage(prepareRecordImage(cards[position])));
 });
-list.querySelectorAll('.archive-index-nav a').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();get(link.getAttribute('href').slice(1)).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}));
+list.querySelectorAll('.archive-index-nav a').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();switchArchiveView(()=>showIndex(get(link.getAttribute('href').slice(1))))}));
+indexViews.forEach(view=>view.querySelector('.index-back').addEventListener('click',()=>switchArchiveView(showList)));
 
 get('close').addEventListener('click', returnToArchive);
 openViewer.addEventListener('click', () => {
@@ -2027,7 +2207,7 @@ if (location.hash==='#archive') {
 }
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !viewer.open && !detail.hidden && document.body.classList.contains('archive-view') && !document.body.classList.contains('mobile-menu-open')) {
+  if (event.key === 'Escape' && !viewer.open && (!detail.hidden || activeIndex) && document.body.classList.contains('archive-view') && !document.body.classList.contains('mobile-menu-open')) {
     event.stopImmediatePropagation();
     returnToArchive();
   }

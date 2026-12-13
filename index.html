@@ -1185,13 +1185,32 @@ async function switchArchiveView(outgoing,incoming,update) {
     return;
   }
   switchingArchiveView = true;
+  const fades = [];
   try {
-    const fadeOut = outgoing.animate([{opacity:1},{opacity:0}],{duration:180,easing:'ease-in',fill:'forwards'});
-    await fadeOut.finished;
-    fadeOut.cancel();
+    let targets = [outgoing];
+    if (outgoing === list) {
+      const viewport = panel.getBoundingClientRect();
+      targets = [list.querySelector('.intro'), ...cards].map(element => ({
+        element, bounds:element.getBoundingClientRect()
+      })).filter(({bounds}) => bounds.bottom>viewport.top && bounds.top<viewport.bottom)
+        .sort((a,b) => a.bounds.top-b.bounds.top || a.bounds.left-b.bounds.left)
+        .map(({element}) => element);
+      if (!targets.length) targets = [outgoing];
+    }
+    const step = Math.min(42,120/Math.max(1,targets.length-1));
+    for (const [index,target] of targets.entries()) {
+      fades.push(target.animate([{opacity:getComputedStyle(target).opacity},{opacity:0}],{
+        duration:190,delay:index*step,easing:'ease-in',fill:'forwards'
+      }));
+    }
+    await Promise.all(fades.map(animation => animation.finished));
     update();
-    await incoming.animate([{opacity:0},{opacity:1}],{duration:300,easing:'ease-out'}).finished;
+    for (const animation of fades) animation.cancel();
+    await incoming.animate([{opacity:0},{opacity:1}],{
+      duration:450,easing:'cubic-bezier(.22,.61,.36,1)',fill:'backwards'
+    }).finished;
   } finally {
+    for (const animation of fades) animation.cancel();
     switchingArchiveView = false;
   }
 }

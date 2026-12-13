@@ -591,7 +591,7 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 #jade-archive .record-image-scroll{overflow:hidden;touch-action:pan-y;position:relative}
 #jade-archive .record-image-scroll.is-zoomed{touch-action:none;cursor:grab}
 #jade-archive #record-image{transform-origin:top left;pointer-events:none;user-select:none;-webkit-user-select:none}
-@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+@media(prefers-reduced-motion:no-preference){
  #jade-archive .object.reveal-pending:not(:focus-visible){opacity:0;transform:translateY(60px)}
  #jade-archive .object.reveal-enter{animation:archive-card-enter 1.4s cubic-bezier(.22,.61,.36,1) both}
 }
@@ -640,6 +640,24 @@ body.archive-view #jade-about{opacity:0;visibility:hidden;pointer-events:none}
 #jade-archive #specimen-text h3{margin:26px 0 8px;color:#b1d6be;font:500 15px/1.4 "Geist Mono",monospace}
 #jade-archive #specimen-text p{margin:0 0 12px}
 #jade-archive #specimen-text strong{font-weight:500;color:#e3ebe4}
+</style><style>
+@media(min-width:701px){
+ #jade-archive .grid > .object{align-self:end}
+ @supports(grid-template-rows:subgrid){
+  #jade-archive .grid{row-gap:0}
+  #jade-archive .grid > .object{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-self:stretch}
+  #jade-archive .object img{grid-row:1;grid-column:1;align-self:end}
+  #jade-archive .object .name{grid-row:2;grid-column:1;align-self:start}
+  #jade-archive .object .card-number{grid-row:2;grid-column:1;position:static;justify-self:end;align-self:start;margin-top:12px}
+  #jade-archive .object .meta{grid-row:3;grid-column:1;margin-bottom:36px}
+ }
+}
+#jade-archive #record{--specimen-body:clamp(17px,1.4vw,20px);color:#e3ebe4;font-size:var(--specimen-body);line-height:1.55}
+#jade-archive #record-title{color:#8fcbab}
+#jade-archive #record :is(#specimen-text h3,#specimen-fields dt){color:#8fcbab;font-size:clamp(15px,1.2vw,18px)}
+#jade-archive #specimen-text strong{color:#a7d6bc}
+#jade-archive #specimen-text p,#jade-archive #specimen-fields dd{font-size:var(--specimen-body)}
+#jade-archive #record .specimen-note{font-size:clamp(14px,1vw,16px)}
 </style></head><body class="home initializing"><div id="full-scan-beam" aria-hidden="true"></div><section id="entry-gate" aria-label="Entry preferences"><div class="entry-inner"><fieldset><legend id="entry-language-label">LANGUAGE</legend><div class="entry-options"><button type="button" data-entry-lang="en">English</button><button type="button" data-entry-lang="zh">中文</button><button type="button" data-entry-lang="fr">Français</button><button type="button" data-entry-lang="tr">Türkçe</button></div></fieldset><p id="entry-advice"></p><div class="entry-settings-pair"><fieldset class="entry-setting"><legend id="entry-sound-label">SOUND</legend><button type="button" class="entry-state" id="entry-sound-state" aria-pressed="false" aria-labelledby="entry-sound-label entry-sound-state">OFF</button></fieldset><fieldset id="entry-full-group" class="entry-setting" hidden><legend id="entry-full-label">FULL SCREEN</legend><button type="button" class="entry-state" id="entry-full-state" aria-pressed="false" aria-labelledby="entry-full-label entry-full-state">OFF</button></fieldset></div><button type="button" id="entry-enter">ENTER</button><button type="button" id="entry-install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M12 6v11m-4-4 4 4 4-4"/></svg><span>INSTALL APP</span></button></div></section><div id="jade-prologue" hidden><div class="prologue-copy"><span class="prologue-context"></span><p></p><button id="prologue-next" type="button" hidden>NEXT</button></div></div><div id="awakening-instruction" role="status" aria-live="polite" hidden></div><button id="skip-intro" type="button" hidden>SKIP</button><dialog id="entry-install-guide"><h2></h2><ol></ol><button type="button" id="entry-close">Close</button></dialog><header><a href="#home" id="brand"><span class="platform-name">THE JADE ATLAS</span></a><button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jade-utilities"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button><nav><button id="state-toggle" type="button">ENTER LABORATORY</button><div id="jade-utilities" class="utility-controls" role="group" aria-label="Interface settings"><div id="resonance-indicator" aria-label="Active sonification frequency"><span id="resonance-name">AMBIENT</span><span id="resonance-hz">—</span><svg viewBox="0 0 42 18" preserveAspectRatio="none" aria-hidden="true"><path id="resonance-wave" d="M0 9H42"/></svg></div><button id="sound-toggle" type="button" aria-pressed="false">SOUND OFF</button><button id="home-toggle" type="button">HOME</button><button id="about-toggle" type="button" aria-expanded="false">ABOUT</button><button id="lab-toggle" type="button">LABORATORY</button><button id="archive-toggle" type="button">ARCHIVE</button><button id="app-exit" type="button" hidden>EXIT</button><button id="lang" type="button" aria-label="Switch language">EN</button><button id="mobile-language-toggle" type="button" aria-expanded="false" aria-controls="mobile-language-options">LANGUAGE: English</button><div id="mobile-language-options" hidden><button type="button" data-menu-lang="en" aria-pressed="true">English</button><button type="button" data-menu-lang="zh" aria-pressed="false">中文</button><button type="button" data-menu-lang="fr" aria-pressed="false">Français</button><button type="button" data-menu-lang="tr" aria-pressed="false">Türkçe</button></div><button id="fullscreen-toggle" type="button" aria-label="Toggle full screen" hidden>FULL SCREEN</button></div></nav></header><section id="jade-archive" aria-labelledby="archive-title" inert><div id="archive-curtain" aria-hidden="true"></div><div class="archive-content">
 <div id="archive-list"><section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
@@ -1971,7 +1989,7 @@ const records = [
   }
 ];
 const cards = [...panel.querySelectorAll('.object')];
-const motionQuery = matchMedia('(max-width:700px) and (prefers-reduced-motion:no-preference)');
+const motionQuery = matchMedia('(prefers-reduced-motion:no-preference)');
 const pendingCards = new Set(cards);
 let revealFrame = 0;
 function revealCards() {
@@ -2183,8 +2201,14 @@ async function switchArchiveView(update,prepare) {
 cards.forEach((card, position) => card.addEventListener('click', () =>
   switchArchiveView(() => showRecord(position),() => decodeRecordImage(prepareRecordImage(card)))
 ));
-get('previous').addEventListener('click', () => showRecord(current - 1));
-get('next').addEventListener('click', () => showRecord(current + 1));
+function goToAdjacentRecord(direction) {
+  const position = current + direction;
+  const card = cards[position];
+  if (!card) return;
+  switchArchiveView(() => showRecord(position), () => decodeRecordImage(prepareRecordImage(card)));
+}
+get('previous').addEventListener('click', () => goToAdjacentRecord(-1));
+get('next').addEventListener('click', () => goToAdjacentRecord(1));
 function showList() {
   detail.hidden = true;
   list.hidden = false;

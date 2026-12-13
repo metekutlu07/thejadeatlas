@@ -40,10 +40,39 @@ dt{color:#a5baad;font:12px "Geist Mono",monospace}
 dd{margin:3px 0 0}
 .note{font-size:12px;color:#a5baad;margin-bottom:24px}
 @media(max-width:640px){.grid{grid-template-columns:1fr;gap:27px}}
+
+header{position:sticky;top:0;z-index:2;background:#000;padding-inline:3vw;padding-block:22px}
+header nav{display:flex;gap:14px;letter-spacing:.07em}
+header [aria-current=page]{color:#a7c7b1}
+#mobile-menu-toggle{display:none;background:none;border:0;padding:0;align-items:center;justify-content:center;min-height:44px;min-width:32px}
+.object{position:relative}
+.object .name{padding-right:36px;font-family:"Geist Mono",monospace;font-size:clamp(16px,4vw,20px)}
+.card-number{position:absolute;right:0;bottom:1.55em;color:#a5baad;font:12px/1.5 "Geist Mono",monospace}
+@media(max-width:700px){
+ header{padding:9px 3vw}
+ #mobile-menu-toggle{display:inline-flex}
+ header nav{display:none;position:absolute;right:3vw;top:100%;width:min(230px,82vw);background:#000;border:1px solid #53675a;text-align:right}
+ #mobile-menu-toggle[aria-expanded=true]+nav{display:grid;gap:0}
+ header nav a{padding:11px 14px;min-height:42px}
+ header nav a+a{border-top:1px solid #425448}
+ .grid{grid-template-columns:1fr;margin-inline:calc(-1 * clamp(20px,5vw,72px))}
+ .object img,.object:nth-last-child(-n+2) img{aspect-ratio:auto;height:auto;background:none}
+ .object .name,.object .meta{margin-inline:clamp(20px,5vw,72px)}
+ .card-number{right:clamp(20px,5vw,72px)}
+}
 </style>
 </head>
 <body>
-<header><a href="/">The Jade Atlas</a><span>Archive</span></header>
+<header>
+<a href="/?from=archive#home">The Jade Atlas</a>
+<button id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="archive-nav"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button>
+<nav id="archive-nav" aria-label="Main navigation">
+<a href="/?from=archive#home">Home</a>
+<a href="/?from=archive#about">About</a>
+<a href="/?from=archive#laboratory">Laboratory</a>
+<a href="/archive/" aria-current="page">Archive</a>
+</nav>
+</header>
 <main>
 <section class="intro" aria-labelledby="archive-title">
 <h1 id="archive-title">Jade Circuits</h1>
@@ -53,52 +82,62 @@ dd{margin:3px 0 0}
 <button class="object" type="button" data-index="0" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-01.webp" alt="" decoding="async">
   <span class="name">Open Loop I</span>
-  <span class="meta">01 · Timing module</span>
+  <span class="card-number">01</span>
+  <span class="meta">Circuit Era 12 · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="1" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-02.webp" alt="" decoding="async">
   <span class="name">Open Loop II</span>
-  <span class="meta">02 · Dual-core processor board</span>
+  <span class="card-number">02</span>
+  <span class="meta">Circuit Era 24 · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="2" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-03.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Open Loop III</span>
-  <span class="meta">03 · Socketed processor board</span>
+  <span class="card-number">03</span>
+  <span class="meta">Circuit Era 31 · River Terrace Workshop</span>
 </button>
 <button class="object" type="button" data-index="3" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-04.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Wing Array I</span>
-  <span class="meta">04 · Graphics board</span>
+  <span class="card-number">04</span>
+  <span class="meta">Circuit Era 46 · Eastern Kiln Workshop</span>
 </button>
 <button class="object" type="button" data-index="5" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-06.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Wing Array II</span>
-  <span class="meta">06 · Graphics board</span>
+  <span class="card-number">06</span>
+  <span class="meta">Circuit Era 59 · Eastern Kiln Workshop</span>
 </button>
 <button class="object" type="button" data-index="6" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-07.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Red Loop</span>
-  <span class="meta">07 · Logic board</span>
+  <span class="card-number">07</span>
+  <span class="meta">Circuit Era 71 · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="7" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-08.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Twin Figures I</span>
-  <span class="meta">08 · Hybrid compute board</span>
+  <span class="card-number">08</span>
+  <span class="meta">Circuit Era 78 · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="8" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-09.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Twin Figures II</span>
-  <span class="meta">09 · Hybrid compute board</span>
+  <span class="card-number">09</span>
+  <span class="meta">Circuit Era 83 · Cloud Edge Workshop</span>
 </button>
 <button class="object" type="button" data-index="4" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-05.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Cycle Dial</span>
-  <span class="meta">05 · Calendar processor</span>
+  <span class="card-number">05</span>
+  <span class="meta">Circuit Era 53 · Ridge Observatory Workshop</span>
 </button>
 <button class="object" type="button" data-index="9" aria-haspopup="dialog">
   <img src="/assets/archive/jade-circuit-10.webp" alt="" loading="lazy" decoding="async">
   <span class="name">Cloud Ring</span>
-  <span class="meta">10 · Signal-routing plate</span>
+  <span class="card-number">10</span>
+  <span class="meta">Circuit Era 90 · Ridge Observatory Workshop</span>
 </button>
 </div>
 </main>
@@ -114,6 +153,12 @@ dd{margin:3px 0 0}
 <div class="actions"><button id="previous" type="button">Previous</button><button id="next" type="button">Next</button></div>
 </dialog>
 <script>
+const menu=document.getElementById('mobile-menu-toggle');
+const nav=document.getElementById('archive-nav');
+function closeMenu(){menu.setAttribute('aria-expanded','false')}
+menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true')));
+document.addEventListener('click',event=>{if(!menu.contains(event.target)&&!nav.contains(event.target))closeMenu()});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}});
 const records = [
   [
     "Open Loop I",

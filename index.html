@@ -305,7 +305,7 @@ body.portrait-chip.home header nav{margin-right:44px}
 @media(max-width:700px) and (orientation:portrait){
 body.portrait-chip.home .research-title{bottom:calc(10dvh + 108px)!important}
 body.portrait-chip.home header #state-toggle{bottom:calc(5dvh + 82px)!important}
-body.portrait-chip.home.intro-complete:not(.awakening):not(.revealing):not(.lab-departing) .object-caption{bottom:6dvh}
+body.portrait-chip.home.intro-complete:not(.awakening):not(.revealing):not(.lab-departing) .object-caption{bottom:max(3dvh, env(safe-area-inset-bottom, 0px))}
 body.portrait-chip.home.intro-complete .stage{touch-action:none}
 body.portrait-chip.home.intro-complete .stage #view{touch-action:none!important;pointer-events:auto!important}
 body.portrait-chip header .utility-controls{width:min(190px,78vw);top:calc(100% + 4px)}
